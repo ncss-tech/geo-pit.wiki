@@ -287,7 +287,7 @@ General rules
 Try not to use Personal Geodatabases (PGDB) (.mdb) format.
 Display, selection, and geoprocessing issues exist when using .mdb files These issues seem to be related to performance (e.g., on machines with both spinning disks and SSDs: about 60 seconds to open a 100 record, 500kb shapefile, another 60 seconds to export (locally)) which then may or may not contribute to the overall flaky behavior that we get in the desktop (i.e., random features just not appearing in the map).
 Figure to the right show time to display different file types; shape files are the slowest and file geodatabases is the quickest.
-Summary list of practices to do when in ArcMap.
+## **Summary list of practices to do when in ArcMap.**
 
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  Many of these you may never encounter using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
 

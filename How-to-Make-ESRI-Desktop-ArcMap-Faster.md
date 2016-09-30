@@ -52,11 +52,12 @@ Make sure external drives are connected to the USB3 port or the thunderbolt port
 •	USB3 icon shown to the right.
 
 
-Use Insomnia on large projects so the computer does not fall asleep.
+**Use Insomnia** on large projects so the computer does not fall asleep.
 •	Click Start
 •	Type insomnia in the search window.
 •	Start program as seen to the right.
 •	Do not minimize the window, it has to be open to work.
+
 
 
 

@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 1.	Adjustments to Windows
 2.	Adjustments in Advanced ArcMap Settings
 3.	Adjustments to ARC Catalog Settings
@@ -8,7 +8,7 @@
 7.	Other New Functions
 8.	Appendix
 
-**Adjustments to Windows**
+### **Adjustments to Windows**
 **Reboot your machine**. Not restarting each day can cause applications and processes to pile up in the Task Manager and, because of this, you can expect slow performance. It is best to start with a clean slate and reboot the machine.
 If you are in ArcMap all day long it is best to restart the computer at lunch to clean out the memory.
 Restart your computer at the start of each day for peak performance; restarting a PC is a good way to clear out its memory and ensure that any errant processes and services that started running get shut down. 
@@ -72,7 +72,8 @@ Make sure external drives are connected to the USB3 port or the thunderbolt port
 This will give ArcMap priority over other programs that are running especially if any of your layers are being accessed over the internet and Outlook is trying to download mail.
 Priority on other Arc Processes may also be changed to High if needed.
  ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/windows_task_manager.jpg)
-Adjustments in Advanced ArcMap Settings
+
+### Adjustments in Advanced ArcMap Settings
 
 **Start ‘AdvancedArcMapSettings.exe’** in the Utilities folder of Desktop10.3 as indicated below.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/advanced_arcmap_settings.jpg)
@@ -99,7 +100,7 @@ In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so tha
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/arcgis_connection_properties.jpg)
 
  
-**Adjustments to ARC Catalog Settings**
+### **Adjustments to ARC Catalog Settings**
 **You can change your home folder in ArcMap/Catalog view.** (Not Arc Catalog).
 At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. You can set a new location for your Home Folder by clicking the browse button and navigating to your desired location. Put the home folder on your extra internal drive or the C: drive for faster response.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/catalog_options_home_folder.jpg)
@@ -152,7 +153,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 
 
  
-## **Adjustments to the Geoprocessing Environments Settings**
+### **Adjustments to the Geoprocessing Environments Settings**
 
 **Copy the default.gdb** to another local drive or C drive.
 * 	Copy the database and paste it twice into the local drive and rename the two databases as ‘Default’ and ‘Scratch’.
@@ -176,7 +177,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
  
 
 
-## **Adjustments to ArcMap Options**
+### **Adjustments to ArcMap Options**
 
 Click Customize > ArcMap Options.
 **In the ‘General’ tab**
@@ -208,7 +209,7 @@ Click Customize > ArcMap Options.
 
 
  
-## **Other Best Practices**
+### **Other Best Practices**
 
 **Put all data on a local drive with the fewest folders and files.**
 * 	ArcMap is programmed to check the validity of all folder connections in the paths in the specific connection.
@@ -299,7 +300,7 @@ Display, selection, and geoprocessing issues exist when using .mdb files These i
 Figure to the right show time to display different file types; shape files are the slowest and file geodatabases is the quickest.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/time_traffice_adjusments.jpg)
 
-## **Summary list of practices to do when in ArcMap.**
+### **Summary list of practices to do when in ArcMap.**
 
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  Many of these you may never encounter using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
 
@@ -343,7 +344,7 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
     * 	   Identify supported image return type.
 
 
-**Other new ArcMap functions**
+### **Other new ArcMap functions**
 
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 

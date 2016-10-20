@@ -46,20 +46,20 @@ In File Explorer, highlight the H drive and set the computer to ‘Work offline�
 Working offline can provide a faster experience accessing Desktop, Documents, Favorites or other offline folder as it uses the offline cache on the hard drive.  Group Policy on computers sets a threshold based on network speed. If the threshold is exceeded, offline mode will automatically be set. In some cases, the threshold may not be exceeded and access to the H: drive may be slow. The computer can be set to offline mode manually.
 Note – Online/offline mode only affects the H: the speed of the drive. F: and S: drive speed will remain dependent on network speed.
 If experiencing any of the symptoms below, going to offline mode will force the computer to use offline cache on hard drive. This will result in faster access to Desktop, Documents, Favorites or other offline folders. 
-•	Slowness accessing files on your H: drive 
-•	Issues with mouse not able to select Favorites in Internet Explorer 
-•	Slowness working in ArcMap or Toolkit 
+* 	Slowness accessing files on your H: drive 
+* 	Issues with mouse not able to select Favorites in Internet Explorer 
+* 	Slowness working in ArcMap or Toolkit 
 
 **Make sure external drives are connected to the USB3 port or the thunderbolt port.** ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/usb3.png)
-•	Store data layers on these drives for faster access.
-•	USB3 icon shown to the right.
+* 	Store data layers on these drives for faster access.
+* 	USB3 icon shown to the right.
 
 
 **Use Insomnia** on large projects so the computer does not fall asleep.
-•	Click Start
-•	Type insomnia in the search window.
-•	Start program as seen to the right.
-•	Do not minimize the window, it has to be open to work.
+* 	Click Start
+* 	Type insomnia in the search window.
+* 	Start program as seen to the right.
+* 	Do not minimize the window, it has to be open to work.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/insomnia.jpg)
 
 

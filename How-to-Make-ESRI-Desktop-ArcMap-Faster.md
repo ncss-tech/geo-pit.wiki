@@ -187,7 +187,8 @@ Click Customize > ArcMap Options.
 * 	This increases the open data window because it is not trying to find some place specific, especially if the last place was on a map service.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/general_tab.jpg)
 
-**In the ‘Display Cache’ tab **
+**In the ‘Display Cache’ tab **  
+
 **Clear the Display Cache. **
 * 	The display cache facilitates panning and zooming in the existing map but if the cache is retained instead of being cleared from one map to the next there is a big performance hit.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/display_cache.jpg)
@@ -276,7 +277,8 @@ Analyzing your map helps you to improve the drawing performance of your ArcMap d
 There are three types of messages in the Prepare window:
 * **Error  **
 * **Warning  **
-* **Message ** 
+* **Message **  
+
 You can right-click each message to get a quick suggestion on how you can address that specific issue. This will also give you access to a help topic with more information, such as additional repair options. The item in bold in each list will provide the default approach for addressing each issue.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/prepare_window.jpg)
 

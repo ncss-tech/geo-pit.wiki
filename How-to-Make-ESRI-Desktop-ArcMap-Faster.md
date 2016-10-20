@@ -232,7 +232,7 @@ Rename your Normal templates. The normal template is the template that is automa
 •	Arc Catalog and Arc Toolbox also have normal templates. If need be, navigate to their respective folders and rename their normal templates as well.
 •	If this does not help startup then you can restore the old ‘Normal.mxt’.
 •	You can also make a default backup so you can always save most of your settings.
-•	
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/templates.jpg)
  
 
 
@@ -242,14 +242,14 @@ Minimize the number of network connections to the server that are saved in an Ar
 Navigate to ArcMap > Windows > Image Analysis Window right-click on the raster and choose “Accelerate”. Give ArcMap a few moments to pre-cache the raster and enjoy the smooth and seamless navigation (hold the “Q” button on the keyboard to pan around the dataset continuously).
 •	This does not work well with networked rasters.
 •	This process uses the graphics card for rendering instead of RAM.
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/image_analysis_accelerate.jpg)
 
 
 
 
 Enable Feature Cache from the Table of Contents > Properties.
 
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/data_frame_properties_feature_cache.jpg)
 
 
 
@@ -259,7 +259,7 @@ Enable Feature Cache from the Table of Contents > Properties.
 
 
 Set a scale range for large vector layers. Large vector layers are notorious for slow rendering, and appear to ‘crawl’ across the screen as they are drawn; particularly the map unit polygons. This setting can be accessed within the layer properties (see at right). An ‘Out beyond’ setting of greater than 1:250,000 is not recommended. For displaying soil data at scales beyond 1:250,000, the gSSURGO is recommended instead.
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/layer_properties.jpg)
 
 
 
@@ -271,20 +271,20 @@ Analyzing your map helps you to improve the drawing performance of your ArcMap d
 •	Click on File >> Analyze Map (screen shot to the right).
 •	An inset window will open at the bottom of your screen.
 •	Errors and warnings give reasons why the map is having poor performance (Example below).
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/analyze_map.jpg)
 
 There are three types of messages in the Prepare window:
 Error  
 Warning  
 Message  
 You can right-click each message to get a quick suggestion on how you can address that specific issue. This will also give you access to a help topic with more information, such as additional repair options. The item in bold in each list will provide the default approach for addressing each issue.
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/prepare_window.jpg)
 
 •	As you evaluate the results in the Prepare window you have the option to address or ignore messages and warnings. If you choose to ignore, you can mark as an exception by right-clicking the message or warning and choosing Mark As Exception.
 •	Click File > Analyze Map on the main menu.
 •	The Prepare window with its list of Errors, Warnings, and Messages will be displayed.
 
- 
+ ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/warning_message.jpg)
 
 Convert floating point to integer for faster processing.
 General rules
@@ -298,6 +298,8 @@ General rules
 Try not to use Personal Geodatabases (PGDB) (.mdb) format.
 Display, selection, and geoprocessing issues exist when using .mdb files These issues seem to be related to performance (e.g., on machines with both spinning disks and SSDs: about 60 seconds to open a 100 record, 500kb shapefile, another 60 seconds to export (locally)) which then may or may not contribute to the overall flaky behavior that we get in the desktop (i.e., random features just not appearing in the map).
 Figure to the right show time to display different file types; shape files are the slowest and file geodatabases is the quickest.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/time_traffice_adjusments.jpg)
+
 ## **Summary list of practices to do when in ArcMap.**
 
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  Many of these you may never encounter using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
@@ -345,10 +347,12 @@ Other new ArcMap functions
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 
 •	Open the feature class properties in a file geodatabase, navigate to fields and you’ll find out that you can now rename them or select a different data type.  Warning you can lose some data when changing data types.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/feature_class_prop.jpg)
 
 2.	Export data table to Excel
 You no longer have to export the tabular data to dBase tables in ArcMap and then open them in EXCEL to save as CSV or XLS documents. Use the tool to convert the data straight to XLS! 
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/table_to_excel.jpg)
 
 
 
@@ -358,18 +362,19 @@ You no longer have to export the tabular data to dBase tables in ArcMap and then
 
 
 
-
-3.	Creating PDF with location data imbedded.
+3.	Creating PDF with location data imbedded.  
 
 Next time, before exporting your map to PDF, try the following:
 •	In ArcMap navigate to File > Export Map
 •	Set the output format to PDF; switch to the ‘Advanced tab’ and make sure that the following options are selected:
 •	Export PDF layers and Feature Attributes
 •	‘Export Map Georeference’ Information is checked.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/export_map.jpg)
 
 Export your map to PDF and open it in your default PDF reader (often Adobe Reader).
 •	In Adobe Reader navigate to Edit > Analysis Tools and enable one of the following tools:
 o	The Geospatial Location tool will be displaying the coordinates as Latitudes and Longitudes as you move the cursor in the data frame
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/object_data_tool.jpg)
 
 The Object Data Tool will show you the GIS attributes that have been embedded in the PDF document. Just double-click on the feature of interest and the attributes will show in the window on the left.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/coordinates.jpg)

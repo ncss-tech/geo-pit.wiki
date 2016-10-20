@@ -348,7 +348,7 @@ Other new ArcMap functions
 •	Open the feature class properties in a file geodatabase, navigate to fields and you’ll find out that you can now rename them or select a different data type.  Warning you can lose some data when changing data types.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/feature_class_prop.jpg)
 
-2.	Export data table to Excel
+2.	### Export data table to Excel
 You no longer have to export the tabular data to dBase tables in ArcMap and then open them in EXCEL to save as CSV or XLS documents. Use the tool to convert the data straight to XLS! 
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/table_to_excel.jpg)

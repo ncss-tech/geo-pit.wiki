@@ -1,4 +1,3 @@
-# **How to Make ESRI Desktop ArcMap Faster**
 ## Table of Contents
 1.	Adjustments to Windows
 2.	Adjustments in Advanced ArcMap Settings

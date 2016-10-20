@@ -18,27 +18,27 @@ Restarting closes all the software running on your PC—not only the programs yo
 If you keep so many programs, e mail messages, and websites open that you think restarting is a hassle, that's probably a sign you should restart your PC. The more things you have open and the longer you keep them running, the greater the chances your PC will bog down and eventually run low on memory.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/performance_options2.jpg)
 
-**Set Performance options:** “Adjust for best performance” (screen shot on left or custom screen shot on the right). Search for ‘Adjust Appearance’ from the Start menu. Check mark ‘Custom’ and uncheck all lines in green. This may not help significantly on newer machines with 16 Gigabytes or more of RAM.
+**Set Performance options:** “Adjust for best performance” (screen shot on left or custom screen shot on the right). Search for ‘Adjust Appearance’ from the Start menu. Check mark ‘Custom’ and **uncheck** all lines in green. This may not help significantly on newer machines with 16 Gigabytes or more of RAM.
 
-Clear out all unneeded files on the C drive to clear out  space for programs to run.
-•	See paper on redirecting C:\TEMP and other files to D drive.
+**Clear out all unneeded files on the C drive to clear out  space for programs to run.**
+* 	See paper on redirecting C:\TEMP and other files to D drive.
 
-Use internal extradrive or flash drive in USB3 port for ReadyBoost.
-•	Again with new machines with lots of RAM it may not help.
-•	If you have a SSD card it may not be an option.
+**Use internal extradrive or flash drive in USB3 port for ReadyBoost.**
+* 	Again with new machines with lots of RAM it may not help.
+* 	If you have a SSD card it may not be an option.
 
 ReadyBoost allows the system to make use of one of these speedy storage devices as a cache, improving overall performance of the system.  The flash storage device that you choose to use for ReadyBoost should meet the following specifications set by Microsoft:
-•	Capacity of at least 256 MB, with at least 64 kilobytes (KB) of free space
-•	At least a 2.5 MB/sec throughput for 4-KB random reads
-•	At least a 1.75 MB/sec throughput for 1MB random writes
+* 	Capacity of at least 256 MB, with at least 64 kilobytes (KB) of free space
+* 	At least a 2.5 MB/sec throughput for 4-KB random reads
+* 	At least a 1.75 MB/sec throughput for 1MB random writes
 Here's another nice feature: If Windows doesn't think ReadyBoost will provide a performance gain, it will tell you and won't let you enable it. (Right screen shot below). Additional information available in the Appendix.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/datadrive_properties_removable_disk.jpg)
 
 
-Redirect the TEMP and TMP variable to C:\TEMP for your account or have Administrator do it for all accounts.
+**Redirect the TEMP and TMP variable** to C:\TEMP for your account or have Administrator do it for all accounts.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/control_panel_environment_variables.jpg)
 
-Set the computer to work offline.
+**Set the computer to work offline.**
 In File Explorer, highlight the H drive and set the computer to ‘Work offline’.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/work_offline.jpg)
 
@@ -50,7 +50,7 @@ If experiencing any of the symptoms below, going to offline mode will force the 
 •	Issues with mouse not able to select Favorites in Internet Explorer 
 •	Slowness working in ArcMap or Toolkit 
 
-Make sure external drives are connected to the USB3 port or the thunderbolt port. ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/usb3.png)
+**Make sure external drives are connected to the USB3 port or the thunderbolt port.** ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/usb3.png)
 •	Store data layers on these drives for faster access.
 •	USB3 icon shown to the right.
 

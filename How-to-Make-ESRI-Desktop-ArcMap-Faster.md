@@ -68,23 +68,23 @@ Make sure external drives are connected to the USB3 port or the thunderbolt port
 
 
 
-Set Process to high priority: In Task manager on the ‘Processes tab’, right click on ‘ArcGISCacheMgr.exe*32’ and set the priority to “high” if you have multiple programs running simultaneously.
+**Set Process to high priority:** In Task manager on the ‘Processes tab’, right click on ‘ArcGISCacheMgr.exe*32’ and set the priority to “high” if you have multiple programs running simultaneously.
 This will give ArcMap priority over other programs that are running especially if any of your layers are being accessed over the internet and Outlook is trying to download mail.
 Priority on other Arc Processes may also be changed to High if needed.
  ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/windows_task_manager.jpg)
 Adjustments in Advanced ArcMap Settings
 
-Start ‘AdvancedArcMapSettings.exe’ in the Utilities folder of Desktop10.3 as indicated below.
+**Start ‘AdvancedArcMapSettings.exe’** in the Utilities folder of Desktop10.3 as indicated below.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/advanced_arcmap_settings.jpg)
 
-Raster settings 
+**Raster settings** 
 In the ‘Raster’ tab, set the ‘maximum number of attribute table entries’ to 100,000,000. (Note: Administrator must do the following changes).
 
-JET engine settings
+**JET engine settings**
 In the ‘Editor’ tab set the ‘JET engine max # of records to calculate’ to 9,000,000.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/jet_engine.jpg)
 
-Data Frame Refresh Rate
+**Data Frame Refresh Rate**
 In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so that ArcMap with draw smoother.
 (Screen shot below).
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/data_refresh.jpg)
@@ -95,28 +95,28 @@ In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so tha
 
 
 
-Do not check for GIS connection: You can right click on the globe icon in the task window and check mark the never check ARCGIS on line. If you do not use the service. This may not make a significant difference on faster machines and fast internet connections.
+**Do not check for GIS connection:** You can right click on the globe icon in the task window and check mark the never check ARCGIS on line. If you do not use the service. This may not make a significant difference on faster machines and fast internet connections.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/arcgis_connection_properties.jpg)
 
  
-Adjustments to ARC Catalog Settings
-You can change your home folder in ArcMap/Catalog view. (Not Arc Catalog).
+**Adjustments to ARC Catalog Settings**
+**You can change your home folder in ArcMap/Catalog view.** (Not Arc Catalog).
 At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. You can set a new location for your Home Folder by clicking the browse button and navigating to your desired location. Put the home folder on your extra internal drive or the C: drive for faster response.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/catalog_options_home_folder.jpg)
 
-Clear out the geoprocessing history by going to Arc Catalog>Geoprocessing > Geoprocessing Options and under ‘Results Management’, change the setting to 'Never Save' or 'Keep results younger than 1 Day'.
-•	If many geoprocessing operations are run from ArcMap, validating the history of these operations for a period of two weeks has a serious impact on the performance.
+**Clear out the geoprocessing history** by going to Arc Catalog>Geoprocessing > Geoprocessing Options and under ‘Results Management’, change the setting to 'Never Save' or 'Keep results younger than 1 Day'.
+* 	If many geoprocessing operations are run from ArcMap, validating the history of these operations for a period of two weeks has a serious impact on the performance.
 
-•	The geoprocessing history is useful if the same processes are executed often, but having saved history from many geoprocessing operations can negatively impact performance in Arc Catalog and ArcMap. The geoprocessing history should be reviewed, and processes that will not be repeated should be deleted.
+* 	The geoprocessing history is useful if the same processes are executed often, but having saved history from many geoprocessing operations can negatively impact performance in Arc Catalog and ArcMap. The geoprocessing history should be reviewed, and processes that will not be repeated should be deleted.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/geoprocessing_options.jpg)
 
-Enable “Background Processing” on this same geoprocessing Options screen.
+**Enable “Background Processing”** on this same geoprocessing Options screen.
 
-Build Pyramids for grids if not already done.
-•	Right click on grid in Catalog
-•	Click on Build Pyramids
-•	Unless you know better use default settings.
+**Build Pyramids for grids if not already done.**
+*       Right click on grid in Catalog
+* 	Click on Build Pyramids
+* 	Unless you know better use default settings.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/build_pyramids.jpg)
 
 
@@ -128,8 +128,8 @@ Build Pyramids for grids if not already done.
 
 
 
-Compact the geodatabase.
-•	Compacting will defragment the geodatabase, which will improve its speed.
+**Compact the geodatabase.**
+* 	Compacting will defragment the geodatabase, which will improve its speed.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/compact_database.jpg)
 
@@ -141,7 +141,7 @@ Compact the geodatabase.
 
 
 
-Preform a spatial Index on all maps 
+**Preform a spatial Index on all maps **
 Within the feature class setting for the “MUPOLYGON” “Add” an index for MUKEY, and “Delete” and “Create” a new spatial index. This will noticeable speed up querying and rendering of the geodatabase
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/spatial_index.jpg)
 
@@ -152,49 +152,49 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 
 
  
-Adjustments to the Geoprocessing Environments Settings
+## **Adjustments to the Geoprocessing Environments Settings**
 
-Copy the default.gdb to another local drive or C drive.
-•	Copy the database and paste it twice into the local drive and rename the two databases as ‘Default’ and ‘Scratch’.
-•	Redirect the workspace in Geoprocessing >> Environments (see below).
-•	If possible, put the ‘Default’ and ‘Scratch’ databases on different drives that way if they are accessed simultaneously the process will be faster.
-•	Creating a lot of temporary data in the scratch geodatabase can fill it up with dead records. Occasionally compact the scratch geodatabase by right-clicking the database in ArcCatalog and select Adminstration/Compact
-Local Cache: Also, move the Local Caches folder to a local drive in your computer or the C drive.
-•	Redirect the cache path to that folder in the Environment settings (see below).
+**Copy the default.gdb** to another local drive or C drive.
+* 	Copy the database and paste it twice into the local drive and rename the two databases as ‘Default’ and ‘Scratch’.
+* 	Redirect the workspace in Geoprocessing >> Environments (see below).
+* 	If possible, put the ‘Default’ and ‘Scratch’ databases on different drives that way if they are accessed simultaneously the process will be faster.
+* 	Creating a lot of temporary data in the scratch geodatabase can fill it up with dead records. Occasionally compact the scratch geodatabase by right-clicking the database in ArcCatalog and select Adminstration/Compact
+**Local Cache**: Also, move the Local Caches folder to a local drive in your computer or the C drive.
+* 	Redirect the cache path to that folder in the Environment settings (see below).
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/local_cache.jpg)
  
 
-Turn off build pyramids in raster storage if using a big model with intermediate raster products.
-•	This will make the model process faster by reducing steps to calculate.
-•	You will need to build a pyramid in Arc Catalog later for faster drawing.
+**Turn off build pyramids** in raster storage if using a big model with intermediate raster products.
+* 	This will make the model process faster by reducing steps to calculate.
+* 	You will need to build a pyramid in Arc Catalog later for faster drawing.
 
  ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/raster_storage.jpg)
 
-Use parallel process function in geoprocessing environments for geoprocessing tasks.
-•	You can set the processing by number of cores 1-4 or percentages. 50 percent will pass the process over half the cores while 100 percent will pass the process across all cores in your machine. A computer with Intel CORE i7 has four cores. This may not work for all process, but I have seen an increase for many tools.
+**Use parallel process function** in geoprocessing environments for geoprocessing tasks.
+* 	You can set the processing by number of cores 1-4 or percentages. 50 percent will pass the process over half the cores while 100 percent will pass the process across all cores in your machine. A computer with Intel CORE i7 has four cores. This may not work for all process, but I have seen an increase for many tools.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/parallel_processing.jpg)
  
 
 
-Adjustments to ArcMap Options
+## **Adjustments to ArcMap Options**
 
 Click Customize > ArcMap Options.
-In the ‘General’ tab
-Remove check mark for “Make newly added layers visible by default”
-•	This will load faster because it is not trying to draw the maps.
-Uncheck go to last location when Add Data dialog first used.
-•	This increases the open data window because it is not trying to find some place specific, especially if the last place was on a map service.
+**In the ‘General’ tab**
+**Remove check mark** for “Make newly added layers visible by default”
+* 	This will load faster because it is not trying to draw the maps.
+**Uncheck go to last location when Add Data dialog first used.**
+* 	This increases the open data window because it is not trying to find some place specific, especially if the last place was on a map service.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/general_tab.jpg)
 
-In the ‘Display Cache’ tab 
-Clear the Display Cache. 
-•	The display cache facilitates panning and zooming in the existing map but if the cache is retained instead of being cleared from one map to the next there is a big performance hit.
+**In the ‘Display Cache’ tab **
+**Clear the Display Cache. **
+* 	The display cache facilitates panning and zooming in the existing map but if the cache is retained instead of being cleared from one map to the next there is a big performance hit.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/display_cache.jpg)
 
 
-In the ‘Data View’ tab
+**In the ‘Data View’ tab**
 
-Check mark “Enable hardware acceleration for supported layers on the DataView tab.
+**Check mark** “Enable hardware acceleration for supported layers on the DataView tab.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/data_view.jpg)
 
@@ -208,39 +208,39 @@ Check mark “Enable hardware acceleration for supported layers on the DataView 
 
 
  
-Other Best Practices
+## **Other Best Practices**
 
-Put all data on a local drive with the fewest folders and files.
-•	ArcMap is programmed to check the validity of all folder connections in the paths in the specific connection.
+**Put all data on a local drive with the fewest folders and files.**
+* 	ArcMap is programmed to check the validity of all folder connections in the paths in the specific connection.
 
-Convert shapefiles to file-based geodatabase - they will render faster.
-Try to keep all projections for each layer the same - on the fly - projections take time.
-•	Whenever possible, set the projection of the ArcMap data frame to the coordinate system to the largest raster data in the map.
-•	When raster imagery is being projected on the fly, it contributes to slower performance. Vector data projects on the fly much more quickly than raster data.
+**Convert shapefiles to file-based geodatabase** - they will render faster.
+**Try to keep all projections for each layer the same** - on the fly - projections take time.
+* 	Whenever possible, set the projection of the ArcMap data frame to the coordinate system to the largest raster data in the map.
+* 	When raster imagery is being projected on the fly, it contributes to slower performance. Vector data projects on the fly much more quickly than raster data.
 
-Run large process in catalog
+**Run large process in catalog**
 
-Make joined field permanent and remove the join, Joined fields slows down performance.
+**Make joined field permanent and remove the join,** Joined fields slows down performance.
 
-If ArcMap is taking a long time to load, try renaming the Normal template.
-Rename your Normal templates. The normal template is the template that is automatically loaded from your user profile every time you launch ArcGIS for Desktop. It contains the UI customizations you have made, including toolbars, buttons, window placements, and more. These templates can become corrupt, so by renaming them, you will prompt the software to generate a new, default normal template. Here is how to rename your normal template in version 10: 
-•	Close Arc Catalog and ArcMap.
-•	Navigate to root %userprofile%\AppData*\Roaming\ESRI\Desktop10.3\ArcMap (*if hidden go to the Tools folder options view).
-•	Open the Templates folder.
-•	There will be a ‘Normal.mxt’ file. Right-click on that file, and rename it to something besides Normal. Then re-start ArcMap.
-•	Arc Catalog and Arc Toolbox also have normal templates. If need be, navigate to their respective folders and rename their normal templates as well.
-•	If this does not help startup then you can restore the old ‘Normal.mxt’.
-•	You can also make a default backup so you can always save most of your settings.
+**If ArcMap is taking a long time to load, try renaming the Normal template.**
+**Rename your Normal templates. **The normal template is the template that is automatically loaded from your user profile every time you launch ArcGIS for Desktop. It contains the UI customizations you have made, including toolbars, buttons, window placements, and more. These templates can become corrupt, so by renaming them, you will prompt the software to generate a new, default normal template. Here is how to rename your normal template in version 10: 
+* 	Close Arc Catalog and ArcMap.
+* 	Navigate to root %userprofile%\AppData*\Roaming\ESRI\Desktop10.3\ArcMap (*if hidden go to the Tools folder options view).
+* 	Open the Templates folder.
+* 	There will be a ‘Normal.mxt’ file. Right-click on that file, and rename it to something besides Normal. Then re-start ArcMap.
+* 	Arc Catalog and Arc Toolbox also have normal templates. If need be, navigate to their respective folders and rename their normal templates as well.
+* 	If this does not help startup then you can restore the old ‘Normal.mxt’.
+* 	You can also make a default backup so you can always save most of your settings.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/templates.jpg)
  
 
 
 
-Minimize the number of network connections to the server that are saved in an ArcMap document. A huge performance hit occurs if an MXD contains many network connections.
+**Minimize the number of network connections** to the server that are saved in an ArcMap document. A huge performance hit occurs if an MXD contains many network connections.
 
-Navigate to ArcMap > Windows > Image Analysis Window right-click on the raster and choose “Accelerate”. Give ArcMap a few moments to pre-cache the raster and enjoy the smooth and seamless navigation (hold the “Q” button on the keyboard to pan around the dataset continuously).
-•	This does not work well with networked rasters.
-•	This process uses the graphics card for rendering instead of RAM.
+**Navigate to ArcMap > Windows > Image Analysis Window right-click on the raster and choose “Accelerate”.** Give ArcMap a few moments to pre-cache the raster and enjoy the smooth and seamless navigation (hold the “Q” button on the keyboard to pan around the dataset continuously).
+* 	This does not work well with networked rasters.
+* 	This process uses the graphics card for rendering instead of RAM.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/image_analysis_accelerate.jpg)
 
 
@@ -273,9 +273,9 @@ Analyzing your map helps you to improve the drawing performance of your ArcMap d
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/analyze_map.jpg)
 
 There are three types of messages in the Prepare window:
-**Error  **
-**Warning  **
-**Message ** 
+* **Error  **
+* **Warning  **
+* **Message ** 
 You can right-click each message to get a quick suggestion on how you can address that specific issue. This will also give you access to a help topic with more information, such as additional repair options. The item in bold in each list will provide the default approach for addressing each issue.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/prepare_window.jpg)
 

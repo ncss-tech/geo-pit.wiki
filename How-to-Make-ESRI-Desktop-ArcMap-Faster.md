@@ -17,6 +17,7 @@ Restart your computer at the start of each day for peak performance; restarting 
 Restarting closes all the software running on your PC—not only the programs you see running on the taskbar, but also dozens of services that might have been started by various programs and never stopped. Restarting can fix mysterious performance problems when the exact cause is hard to pinpoint.
 
 If you keep so many programs, e mail messages, and websites open that you think restarting is a hassle, that's probably a sign you should restart your PC. The more things you have open and the longer you keep them running, the greater the chances your PC will bog down and eventually run low on memory.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/performance_options2.jpg)
 
 **Set Performance options:** “Adjust for best performance” (screen shot on left or custom screen shot on the right). Search for ‘Adjust Appearance’ from the Start menu. Check mark ‘Custom’ and uncheck all lines in green. This may not help significantly on newer machines with 16 Gigabytes or more of RAM.
 
@@ -32,12 +33,15 @@ ReadyBoost allows the system to make use of one of these speedy storage devices 
 •	At least a 2.5 MB/sec throughput for 4-KB random reads
 •	At least a 1.75 MB/sec throughput for 1MB random writes
 Here's another nice feature: If Windows doesn't think ReadyBoost will provide a performance gain, it will tell you and won't let you enable it. (Right screen shot below). Additional information available in the Appendix.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/datadrive_properties_removable_disk.jpg)
 
 
 Redirect the TEMP and TMP variable to C:\TEMP for your account or have Administrator do it for all accounts.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/control_panel_environment_variables.jpg)
 
 Set the computer to work offline.
 In File Explorer, highlight the H drive and set the computer to ‘Work offline’.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/work_offline.jpg)
 
 
 Working offline can provide a faster experience accessing Desktop, Documents, Favorites or other offline folder as it uses the offline cache on the hard drive.  Group Policy on computers sets a threshold based on network speed. If the threshold is exceeded, offline mode will automatically be set. In some cases, the threshold may not be exceeded and access to the H: drive may be slow. The computer can be set to offline mode manually.
@@ -47,7 +51,7 @@ If experiencing any of the symptoms below, going to offline mode will force the 
 •	Issues with mouse not able to select Favorites in Internet Explorer 
 •	Slowness working in ArcMap or Toolkit 
 
-Make sure external drives are connected to the USB3 port or the thunderbolt port. 
+Make sure external drives are connected to the USB3 port or the thunderbolt port. ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/usb3.png)
 •	Store data layers on these drives for faster access.
 •	USB3 icon shown to the right.
 
@@ -57,6 +61,7 @@ Make sure external drives are connected to the USB3 port or the thunderbolt port
 •	Type insomnia in the search window.
 •	Start program as seen to the right.
 •	Do not minimize the window, it has to be open to work.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/insomnia.jpg)
 
 
 
@@ -67,21 +72,24 @@ Make sure external drives are connected to the USB3 port or the thunderbolt port
 Set Process to high priority: In Task manager on the ‘Processes tab’, right click on ‘ArcGISCacheMgr.exe*32’ and set the priority to “high” if you have multiple programs running simultaneously.
 This will give ArcMap priority over other programs that are running especially if any of your layers are being accessed over the internet and Outlook is trying to download mail.
 Priority on other Arc Processes may also be changed to High if needed.
- 
+ ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/windows_task_manager.jpg)
 Adjustments in Advanced ArcMap Settings
 
 Start ‘AdvancedArcMapSettings.exe’ in the Utilities folder of Desktop10.3 as indicated below.
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/advanced_arcmap_settings.jpg)
 
 Raster settings 
 In the ‘Raster’ tab, set the ‘maximum number of attribute table entries’ to 100,000,000. (Note: Administrator must do the following changes).
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/advanced_arcmap_settings.jpg)
 
 JET engine settings
 In the ‘Editor’ tab set the ‘JET engine max # of records to calculate’ to 9,000,000.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/jet_engine.jpg)
 
 Data Frame Refresh Rate
 In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so that ArcMap with draw smoother.
 (Screen shot below).
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/data_refresh.jpg)
 
 
 

@@ -200,6 +200,13 @@ Click Customize > ArcMap Options.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/data_view.jpg)
 
+On the 'Raster' tab click on “File formats”
+Check the “Search only files that match…” radio button
+Then uncheck all raster formats that you do not use.
+This will improve loading time because it is not searching for every kind of file.
+![](geo-pit/wiki_pictures/make_arcmap_faster/raster_tab_arcmap_options.jpg)
+![](geo-pit/wiki_pictures/make_arcmap_faster/raster_file_formats_prop.jpg)
+
 
 
 

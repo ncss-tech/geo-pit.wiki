@@ -6,8 +6,8 @@ A survey can be created in Survey123 web wizard or downloaded software. There is
 Collector and Survey123 provide a way to collaborate and share data utilizing ArcGIS Online.  These could be used for collecting transect, pedon, or OSD data. They could also be used for capturing location of water data loggers and metadata information or issues in the field that could be used for a future project. 
 
 Requirements: 
-* •	ArcGIS online user account & added to the group
-* •	Phone or tablet with wireless accessibility, if in the field – ability to work offline with the Collector App
+* 	ArcGIS online user account & added to the group
+* 	Phone or tablet with wireless accessibility, if in the field – ability to work offline with the Collector App
 
 Map Package can be created with ‘Tile Package Kreator.’ The map packages can be loaded on a smart device to provide functionality in the field without service for Survey123. 
 

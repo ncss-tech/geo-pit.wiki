@@ -343,6 +343,8 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
     * 	    Use the optimum compression method.
     * 	    Set the optimum compression quality.
     * 	    Set the optimum mosaic method.
+  *To stop ArcMap from redrawing symbology and attributes after other symbology is altered, create a 'New Basemap Layer.' After you have your symbology and attributes set, right click on the data frame in TOC and select 'New Basemap Layer,' it's similar to group layer. The layers can be dropped into this group, it will redraw them once and store this view rather than redrawing every time that a change is made. The layer can be pulled out of the group, if a change needs made. 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/new_base_layer.jpg)
 * 	Catalog parameters:
     * 	    Limit the maximum number of records returned per request (mosaic dataset only).
     * 	    Select the appropriate metadata level.

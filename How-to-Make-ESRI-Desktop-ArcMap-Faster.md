@@ -1,3 +1,5 @@
+Compiled by Kevin Godsey 
+
 # Table of Contents
 1.	Adjustments to Windows
 2.	Adjustments in Advanced ArcMap Settings

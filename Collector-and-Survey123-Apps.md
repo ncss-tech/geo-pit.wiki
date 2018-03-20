@@ -5,6 +5,12 @@ A point feature class was created in a file geodatabase with the appropriate col
 A survey can be created in Survey123 web wizard or downloaded software. There is a list of common questions to choose from. Questions can be added to the form and modified for convenience. Some options include Single line or Multiline text, single or multiple choice, dropdown, date, and image attachment. There are also several themes to choose from. Some analysis options with each question on the website include, histograms, bar or pie charts, and maps. The data tab shows a map and attribute table with options to download CSV, shapefile or file geodatabase. 
 Collector and Survey123 provide a way to collaborate and share data utilizing ArcGIS Online.  These could be used for collecting transect, pedon, or OSD data. They could also be used for capturing location of water data loggers and metadata information or issues in the field that could be used for a future project. 
 
+* add - now() - to default column for date/time
+* add - username or email - auto fill when signed in 
+* can read a barcode
+* for latitude or longitude - pulldata("@geopoint", ${location}, "y or x")
+* convert inches to centimeters - 2.54 *${column}
+
 Requirements: 
 * 	ArcGIS online user account & added to the group
 * 	Phone or tablet with wireless accessibility, if in the field – ability to work offline with the Collector App

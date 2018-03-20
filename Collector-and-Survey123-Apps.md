@@ -12,6 +12,3 @@ Requirements:
 Map Package can be created with ‘Tile Package Kreator.’ The map packages can be loaded on a smart device to provide functionality in the field without service for Survey123. 
 
 Vector tile package draws and labels vector data quickly in ArcGIS Online. The current problem is that it can be the only layer in the map on ArcGIS Online and does not work with Survey123 and Collector. Hopefully, they will make it more functional in the future. It is more functional in ArcPro and works with other layers. 
-
-<iframe width="640" height="360" src="https://www.youtube.com/embed/videoseries?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-&amp;ecver=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-

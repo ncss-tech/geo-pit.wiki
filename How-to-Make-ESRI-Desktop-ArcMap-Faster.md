@@ -143,7 +143,8 @@ At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through th
 
 
 
-
+**Compress File Geodatabase **
+* Compress the File Geodatabase for faster analysis and storage use. 
 **Preform a spatial Index on all maps **
 Within the feature class setting for the “MUPOLYGON” “Add” an index for MUKEY, and “Delete” and “Create” a new spatial index. This will noticeable speed up querying and rendering of the geodatabase
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/spatial_index.jpg)

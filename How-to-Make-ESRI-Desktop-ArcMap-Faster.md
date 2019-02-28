@@ -36,6 +36,8 @@ ReadyBoost allows the system to make use of one of these speedy storage devices 
 Here's another nice feature: If Windows doesn't think ReadyBoost will provide a performance gain, it will tell you and won't let you enable it. (Right screen shot below). Additional information available in the Appendix.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/datadrive_properties_removable_disk.jpg)
 
+****Clear all extraneous icons from your desk top:****  Move files to appropriate folders and move any short cuts that are used regularly to the taskbar.  This will free up more memory that will be available for programs to function.  Also, use the organize icons so they align on the left side of the screen; scattered icons take more memory.
+
 
 **Redirect the TEMP and TMP variable** to C:\TEMP for your account or have Administrator do it for all accounts.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/control_panel_environment_variables.jpg)

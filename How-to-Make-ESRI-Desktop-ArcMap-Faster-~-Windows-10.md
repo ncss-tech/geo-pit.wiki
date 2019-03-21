@@ -1,4 +1,6 @@
-**Table of Contents**
+Compiled by Kevin Godsey
+
+# **Table of Contents**
 1.	Adjustments to Windows
 2.	Adjustments in Advanced ArcMap Settings
 3.	Adjustments to ARC Catalog Settings
@@ -8,10 +10,12 @@
 7.	Other New Functions
 8.	Appendix
 
-**Adjustments to Windows**
+### **Adjustments to Windows**
 
 **Remove all extraneous programs from the main menu screen. **
-All the large boxes on the righthand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the taskbar at the bottom of the screen.
+All the large boxes on the righthand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the taskbar at the bottom of the screen. 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Window.JPG)
+
 Another place you can remove programs from start up is in the task manager window on the Startup tab. Right click on the program and click disable; again, this only disables the program from starting at start up. 
 
 **Remove all icon from the desktop.**  These take up memory and increase startup time.  Move them to another location.  If you really need a quick file then move the file and create a shortcut to the file and put the short cut on the desktop, it takes a lot less memory.  Use the auto sort to arrange the icons.  Sorted icons takes up less memory then scattered icons.
@@ -23,10 +27,15 @@ Restart your computer at the start of each day for peak performance; restarting 
 
 Restarting closes all the software running on your PC—not only the programs you see running on the taskbar, but also dozens of services that might have been started by various programs and never stopped. Restarting can fix mysterious performance problems when the exact cause is hard to pinpoint.
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/task_manager.jpg)
+
 If you keep so many programs, e mail messages, and websites open that you think restarting is a hassle, that's probably a sign you should restart your PC. The more things you have open and the longer you keep them running, the greater the chances your PC will bog down and eventually run low on memory.
 **Windows setting**
 **Set Performance options:** In settings type Performance in search window and click on Adjust the appearance and performance of windows.  “Adjust for best performance” or check mark ‘Custom’ and click on smooth edge of screen fonts.  This will make the fonts on the screen more legible.  
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/performance_setting1.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/performance_setting2.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/performance_setting3.jpg)
 
 
 
@@ -42,6 +51,8 @@ This may not help significantly on newer machines with 16 Gigabytes or more of R
 
 
 Turn off tips and tricks in settings>notifications & actions.
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/setting1.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/setting2.jpg)
 
 
 **Clear out all unneeded files on the C drive to make space available or programs to run.**
@@ -96,7 +107,7 @@ Right screen shot show the changes.
 **Make sure external drives are connected to the USB3 port or the thunderbolt port. **
 •	Store data layers on theses drive for faster access.
 •	USB3 icon shown to the right.
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/usb3.jpg)
 
 **Use Insomnia** on large projects so the computer does not fall asleep.
 •	Click Start
@@ -104,7 +115,8 @@ Right screen shot show the changes.
 •	Start program as seen to the right.
 •	Do not minimize the window, it must be open to work.
 
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Insomnia.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Insomnia2.jpg)
 
 
 
@@ -112,42 +124,47 @@ Right screen shot show the changes.
 **Set Process to high priority:** In Task manager on the ‘Processes tab’, right click on ‘ArcGISCacheMgr.exe*32’ and set the priority to “high” if you have multiple programs running simultaneously.
 This will give ArcMap priority over other programs that are running especially if any of your layers are being accessed over the internet and Outlook is trying to download mail.
 Priority on other Arc Processes may also be changed to High if needed.
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/high_priority.jpg)
  
 **Adjustments in Advanced ArcMap Settings**
 
 Start ‘AdvancedArcMapSettings.exe’ in the Utilities folder of Desktop10.5 as indicated below.  These need to be changed by your administrator.
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting.jpg)
 
 **Raster settings **
 In the ‘Raster’ tab, set the ‘maximum number of attribute table entries’ to 100,000,000. (Note: Administrator must do the following changes).
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting_raster.jpg)
+
 **JET engine settings**
 In the ‘Editor’ tab set the ‘JET engine max # of records to calculate’ to 9,000,000.
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting_editor.jpg)
 
 **Data Frame Refresh Rate**
 In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so that ArcMap with draw smoother.
 (Screen shot below).
 
-
-
-
-
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting_data_frame.jpg)
 
 **Do not check for GIS connection: **You can right click on the globe icon in the task window and check mark the never check ARCGIS on line. If you do not use the service. This may not make a significant difference on faster machines and fast internet connections.
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcgis_connection_properties.jpg)
 
 **Adjustments to ARCCatalog Settings**
 **You can change your home folder in ArcMap/Catalog view.** (Not ArcCatalog).
 At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. You can set a new location for your Home Folder by clicking the browse button and navigating to your desired location. Put the home folder on your extra internal drive or the C: drive for faster response.
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_catalog_options.jpg)
 
 **Build Pyramids for grids if not already done.**
 •	Right click on grid in Catalog
 •	Click on Build Pyramids
 •	Unless you know better use default settings.
 
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_catalog_options_build_pyramids.jpg)
 
 
 
@@ -160,7 +177,7 @@ At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through th
 **Compact the geodatabase.**
 •	Compacting will defragment the geodatabase, which will improve its speed.  Right click on the geodatabase in catalog then Administration then Compact Database. Compact the default and Scratch databases regularly.
 
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_catalog_options_compact_database.jpg)
 
 
 
@@ -186,6 +203,7 @@ Your indexes may become fragmented after geodatabase compression. Running the Re
 **Preform a spatial Index on all maps **
 Within the feature class setting for the “MUPOLYGON” “Add” an index for MUKEY, and “Delete” and “Create” a new spatial index. This will noticeable speed up querying and rendering of the geodatabase
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/spatial_index.jpg)
 
 
 
@@ -198,6 +216,8 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 
 **Adjustments to the Geoprocessing Environments Settings**
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/geoprocessing_options.jpg)
+
 **Clear out the geoprocessing history** by going to Arc Catalog>Geoprocessing > Geoprocessing Options and under ‘Results Management’, change the setting to 'Keep results younger than 1 Day' or never at the bottom of the screen.
 
 •	If many geoprocessing operations are run from ArcMap, validating the history of these operations for a period of two weeks has a serious impact on the performance.
@@ -206,7 +226,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 
 **Enable “Background Processing”** on this same geoprocessing Options screen. Check mark box "Enable"
 
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/geoprocessing_options_background_processing.jpg)
 
 
 
@@ -229,7 +249,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 **Local Cache:** Also, move the Local Caches folder to a local drive in your computer or the C drive.
 •	Redirect the cache path to that folder in the Environment settings (see below).
 
- 
+ ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/environement_setting_workspace.jpg)
 
 
 **Turn off build pyramids** in raster storage if using a big model with intermediate raster products.
@@ -241,7 +261,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 **Use parallel process function** in geoprocessing environments for geoprocessing tasks.
 •	You can set the processing by number of cores 1-4 or percentages. 50 percent will pass the process over half the cores while 100 percent will pass the process across all cores in your machine. A computer with Intel CORE i7 has four cores. This may not work for all process, but I have seen an increase for many tools.
 
- 
+ ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/environement_setting_parallel_processing.jpg)
 
 
 **Adjustments to ArcMap Options**

@@ -12,7 +12,7 @@ Compiled by Kevin Godsey
 
 ### **Adjustments to Windows**
 
-**Remove all extraneous programs from the main menu screen. **
+<b>Remove all extraneous programs from the main menu screen. </b>
 All the large boxes on the righthand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the taskbar at the bottom of the screen. 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Window.JPG)
 
@@ -51,6 +51,7 @@ This may not help significantly on newer machines with 16 Gigabytes or more of R
 
 
 Turn off tips and tricks in settings>notifications & actions.
+
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/setting1.jpg)
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/setting2.jpg)
 
@@ -108,6 +109,7 @@ Right screen shot show the changes.
 **Make sure external drives are connected to the USB3 port or the thunderbolt port.**
 *	Store data layers on theses drive for faster access.
 * 	USB3 icon shown to the right.
+
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/usb3.jpg)
 
 **Use Insomnia** on large projects so the computer does not fall asleep.
@@ -281,6 +283,7 @@ Click Customize > ArcMap Options.
 * 	The display cache facilitates panning and zooming in the existing map but if the cache is retained instead of being cleared from one map to the next there is a big performance hit.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_options_display_cache.jpg)
+
 Create a folder in C:\geodata and name it Local Caches.  Change the path to this folder for the display cache.
 
 
@@ -327,6 +330,7 @@ This will improve loading time because it is not searching for every kind of fil
 Setting the auto cache will speed up vector data editing in a map scale extent.
 * 	Right click on editor frame and click on Data frame Properties.
 * 	Check mark Automatically build cache and set minimum. Set editing extent to 5000, Example shown below.
+
  ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/data_frame_prop1.jpg)
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/data_frame_prop.jpg)
 
@@ -422,7 +426,9 @@ General rules
 **Do not  use** Personal Geodatabases **(PGDB)** (.mdb) format, use file geodatabase **(GDB)**.
 Display, selection, and geoprocessing issues exist when using .mdb files These issues seem to be related to performance (e.g., on machines with both spinning disks and SSDs: about 60 seconds to open a 100 record, 500kb shapefile, another 60 seconds to export (locally)) which then may or may not contribute to the overall flaky behavior that we get in the desktop (i.e., random features just not appearing in the map).
 Figure to the right show time to display different file types; shape files are the slowest and file geodatabases is the quickest.
+
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/data_access.jpg)
+
 **Summary list of practices to do when in ArcMap.**
 
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  Many of these you may never encounter using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
@@ -489,11 +495,12 @@ Next time, before exporting your map to PDF, try the following:
 * 	Set the output format to PDF; switch to the ‘Advanced tab’ and make sure that the following options are selected:
 * 	Export PDF layers and Feature Attributes
 * 	‘Export Map Geo-reference’ Information is checked.
+
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/export_map.jpg)
 
 Export your map to PDF and open it in your default PDF reader (often Adobe Reader).
 * 	In Adobe Reader navigate to Edit > Analysis Tools and enable one of the following tools:
-o	The Geospatial Location tool will be displaying the coordinates as Latitudes and Longitudes as you move the cursor in the data frame
+<ul>o	The Geospatial Location tool will be displaying the coordinates as Latitudes and Longitudes as you move the cursor in the data frame </ul>
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/analysis.jpg)
 

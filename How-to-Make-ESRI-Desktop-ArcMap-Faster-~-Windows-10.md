@@ -428,8 +428,8 @@ Figure to the right show time to display different file types; shape files are t
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  Many of these you may never encounter using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
 
 * 	Less is more. Turn off all unnecessary layers 
-** *   	Start simple.
-** *  	Use field visibility.
+<li> 	Start simple. </li>
+*  	Use field visibility.
 * 	Use scale dependencies:
 o	Display appropriate data for the given scale.
 o	Display the same number of features at all scales.

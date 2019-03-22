@@ -468,7 +468,7 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
 <dd>o	Identify supported image return type. </dd>
 </dl>
 
-Other new ArcMap functions
+<b>Other new ArcMap functions </b>
 
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 
@@ -494,6 +494,7 @@ Next time, before exporting your map to PDF, try the following:
 Export your map to PDF and open it in your default PDF reader (often Adobe Reader).
 * 	In Adobe Reader navigate to Edit > Analysis Tools and enable one of the following tools:
 o	The Geospatial Location tool will be displaying the coordinates as Latitudes and Longitudes as you move the cursor in the data frame
+
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/analysis.jpg)
 
 The Object Data Tool will show you the GIS attributes that have been embedded in the PDF document. Just double-click on the feature of interest and the attributes will show in the window on the left.

@@ -105,8 +105,8 @@ Right screen shot show the changes.
 
 
 
-**Make sure external drives are connected to the USB3 port or the thunderbolt port. **
-•	Store data layers on theses drive for faster access.
+**Make sure external drives are connected to the USB3 port or the thunderbolt port.**
+*•	Store data layers on theses drive for faster access.
 •	USB3 icon shown to the right.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/usb3.jpg)
 

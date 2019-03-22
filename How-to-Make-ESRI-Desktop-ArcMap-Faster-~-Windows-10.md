@@ -61,7 +61,8 @@ Move all unneeded files from the C: drive to an external drive.  Also use disk c
 **Clean out the recycle bin regularly.**  This will free up more memory.  
 **Clean out the C:\Temp** folders of unneeded files.
 
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/disk_clean.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/disk_clean2.jpg)
 
 
 
@@ -85,16 +86,16 @@ ReadyBoost allows the system to make use of one of these speedy storage devices 
 •	At least a 1.75 MB/sec throughput for 1MB random writes
 Here's another nice feature: If Windows doesn't think ReadyBoost will provide a performance gain, it will tell you and won't let you enable it. (Right screen shot below). Additional information available in the Appendix.
 
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/data_properties.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/data_properties2.jpg)
 
 
 **Redirect the TEMP and TMP variable** to C:\Temp for your account.
 In settings>accounts search for environment and click on Edit environment variables for your account. 
 Right screen shot show the changes.
 
-
-
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/settings_temp.jpg)
+![]()://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/environment_variable.jpg)
 
 
 
@@ -115,8 +116,8 @@ Right screen shot show the changes.
 •	Start program as seen to the right.
 •	Do not minimize the window, it must be open to work.
 
-![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Insomnia.jpg)
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Insomnia2.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Insomnia.jpg)
 
 
 
@@ -200,7 +201,7 @@ Your indexes may become fragmented after geodatabase compression. Running the Re
 
 
 
-**Preform a spatial Index on all maps **
+**Preform a spatial Index on all maps**
 Within the feature class setting for the “MUPOLYGON” “Add” an index for MUKEY, and “Delete” and “Create” a new spatial index. This will noticeable speed up querying and rendering of the geodatabase
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/spatial_index.jpg)
@@ -256,7 +257,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 •	This will make the model process faster by reducing steps to calculate.
 •	You will need to build a pyramid in Arc Catalog later for faster drawing.
 
- 
+ ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/raster_storage.jpg)
 
 **Use parallel process function** in geoprocessing environments for geoprocessing tasks.
 •	You can set the processing by number of cores 1-4 or percentages. 50 percent will pass the process over half the cores while 100 percent will pass the process across all cores in your machine. A computer with Intel CORE i7 has four cores. This may not work for all process, but I have seen an increase for many tools.

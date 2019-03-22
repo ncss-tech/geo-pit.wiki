@@ -427,46 +427,48 @@ Figure to the right show time to display different file types; shape files are t
 
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  Many of these you may never encounter using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
 
-* 	Less is more. Turn off all unnecessary layers 
-   <li> 	Start simple. </li>
-*  	Use field visibility.
-* 	Use scale dependencies:
-o	Display appropriate data for the given scale.
-o	Display the same number of features at all scales.
-* 	Select the appropriate point representation:
-o	Use single-layer simple or character markers.
-o	Use Enhanced Metafiles instead of bitmaps.
-o	Use integer fields for symbol values.
-o	Avoid halos, complex shapes, and masking.
-* 	Select the appropriate lines and polygons:
-o	Use the ESRI Optimized style.
-o	Avoid cartographic lines and polygon outlines.
-* 	Use appropriate text and labeling:
-o	Use annotation instead of labels.
-o	Use indexed fields.
-o	Use label and feature conflict weights sparingly.
-o	Avoid special effects (fill patterns, halos, callouts, and back grounds).
-o	Avoid very large text size (60+ pts).
-o	Avoid Maplex for dynamic labeling (avoid over-use).
-* 	Image parameters:
-o	Limit the maximum image size per request.
-o	Limit the maximum number of rasters per mosaic.
-o	Select the optimum resampling method.
-	Display discrete data with (Nearest Neighbor or Majority)
-	Display continuous data with (Bilinear Interpolation or Cubic Convolution)
-o	Use the optimum compression method.
-o	Set the optimum compression quality.
-o	Set the optimum mosaic method.
-* 	Catalog parameters:
-o	Limit the maximum number of records returned per request (mosaic dataset only).
-o	Select the appropriate metadata level.
-	Basic, full, or none
-* 	Set the appropriate allowed fields (mosaic dataset only).
-* 	Download parameters:
-o	Select appropriate output and virtual directories.
-o	Identify supported image return type. 
+<dl>
+   <dt>Less is more. Turn off all unnecessary layers </dt>
+   <dd>oStart simple.</dd>
+   <dd>oUse field visibility.</dd>
+   <dt>Use scale dependencies:</dt>
+   <dd>o Display appropriate data for the given scale. </dd>
+   <dd>o Display the same number of features at all scales.</dd>
+<dt> 	Select the appropriate point representation:</dt>
+<dd>o	Use single-layer simple or character markers.</dd>
+<dd>o	Use Enhanced Metafiles instead of bitmaps.</dd>
+<dd>o	Use integer fields for symbol values.</dd>
+<dd>o	Avoid halos, complex shapes, and masking.</dd>
+<dt>	Select the appropriate lines and polygons:</dt>
+<dd>o	Use the ESRI Optimized style.</dd>
+<dd>o	Avoid cartographic lines and polygon outlines.</dd>
+<dt>	Use appropriate text and labeling:</dt>
+<dd>o	Use annotation instead of labels.</dd>
+<dd>o	Use indexed fields.</dd>
+<dd>o	Use label and feature conflict weights sparingly.</dd>
+<dd>o	Avoid special effects (fill patterns, halos, callouts, and back grounds).</dd>
+<dd>o	Avoid very large text size (60+ pts).</dd>
+<dd>o	Avoid Maplex for dynamic labeling (avoid over-use).</dd>
+<dt>	Image parameters:</dt>
+<dd>o	Limit the maximum image size per request.</dd>
+<dd>o	Limit the maximum number of rasters per mosaic.</dd>
+<dd>o	Select the optimum resampling method.</dd>
+<ul>	Display discrete data with (Nearest Neighbor or Majority)</ul>
+<ul>	Display continuous data with (Bilinear Interpolation or Cubic Convolution)</ul>
+<dd>o	Use the optimum compression method.</dd>
+<dd>o	Set the optimum compression quality.</dd>
+<dd>o	Set the optimum mosaic method.</dd>
+<dt> 	Catalog parameters:</dt>
+<dd>o	Limit the maximum number of records returned per request (mosaic dataset only).</dd>
+<dd>o	Select the appropriate metadata level.</dd>
+<ul>	Basic, full, or none</ul>
+<dt>	Set the appropriate allowed fields (mosaic dataset only).</dt>
+<dt>	Download parameters:</dt>
+<dd>o	Select appropriate output and virtual directories.</dd>
+<dd>o	Identify supported image return type. </dd>
+</dl>
 
-**Other new ArcMap functions**
+Other new ArcMap functions
 
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 

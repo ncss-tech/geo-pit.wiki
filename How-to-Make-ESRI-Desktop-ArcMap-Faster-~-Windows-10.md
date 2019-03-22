@@ -77,8 +77,8 @@ Move all unneeded files from the C: drive to an external drive.  Also use disk c
 **Close all extra applications in task manager:** it will free up RAM.
 
 **Use internal extradrive or flash drive in USB3 port for ReadyBoost.**
-*•	It may not help with new machines with lots of RAM.
-*•	If you have a SSD card it may not be an option.
+* •	It may not help with new machines with lots of RAM.
+* •	If you have a SSD card it may not be an option.
 Right click on external drive in fashport and open properties box.  If it can use readyboost the option will be in the window. Screen shot on left shows usable drive and screen shot on the right shows where a drive can not be used.
 ReadyBoost allows the system to make use of one of these speedy storage devices as a cache, improving overall performance of the system.  The flash storage device that you choose to use for ReadyBoost should meet the following specifications set by Microsoft:
 •	Capacity of at least 256 MB, with at least 64 kilobytes (KB) of free space

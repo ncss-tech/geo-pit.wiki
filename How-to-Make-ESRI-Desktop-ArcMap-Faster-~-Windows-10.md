@@ -374,7 +374,7 @@ Setting the auto cache will speed up vector data editing in a map scale extent.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_templates.jpg)
 
 
-**Minimize the number of network connections **to the server that are saved in an ArcMap document. A huge performance hit occurs if an MXD contains many network connections.
+**Minimize the number of network connections** to the server that are saved in an ArcMap document. A huge performance hit occurs if an MXD contains many network connections.
 
 **Navigate to ArcMap > Windows > Image Analysis Window right-click on the raster and choose “Accelerate”.** Give ArcMap a few moments to pre-cache the raster and enjoy the smooth and seamless navigation (hold the “Q” button on the keyboard to pan around the dataset continuously).
 * 	This does not work well with a networked raster.

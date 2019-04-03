@@ -277,18 +277,20 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
  ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/environement_setting_parallel_processing.jpg)
 
 
-**Adjustments to ArcMap Options**
+<div align="center"><b>Adjustments to ArcMap Options</b></div>
 
 Click Customize > ArcMap Options.
+
 **In the ‘General’ tab**
 **Remove check mark** for “Make newly added layers visible by default”
 * 	This will load faster because it is not trying to draw the maps.
+
 **Uncheck go to last location when Add Data dialog first used.**
 * 	This increases the open data window because it is not trying to find some place specific, especially if the last place was on a map service.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_options.jpg)
 
-**In the ‘Display Cache’ tab **
+**In the ‘Display Cache’ tab**
 **Clear the Display Cache.** 
 * 	The display cache facilitates panning and zooming in the existing map but if the cache is retained instead of being cleared from one map to the next there is a big performance hit.
 

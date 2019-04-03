@@ -1,16 +1,14 @@
 Compiled by Kevin Godsey 
 
-# Table of Contents
-1.	Adjustments to Windows
-2.	Adjustments in Advanced ArcMap Settings
-3.	Adjustments to ARC Catalog Settings
-4.	Adjustments to ArcMap Geoprocessing Settings
-5.	Adjustments to ArcMap Option Settings
-6.	General Practices for ArcMap
-7.	Other New Functions
-8.	Appendix
+<div align="left"><a href="#C1">1.	Adjustments to Windows </a></div>
+<div align="left"><a href="#C2">2.	Adjustments in Advanced ArcMap Settings</a></div>
+<div align="left"><a href="#C3">3.	Adjustments to ArcCatalog Settings</a></div>
+<div align="left"><a href="#C4">4.	Adjustments to ArcMap Geoprocessing Settings</a></div>
+<div align="left"><a href="#C5">5.	Adjustments to ArcMap Options</a></div>
+<div align="left"><a href="#C6">6.	Other Best Practices</a></div>
+<div align="left"><a href="#C7">7.	Other New ArcMap Functions</a></div>
 
-### **Adjustments to Windows**
+<div align="center"><h3 id="C1"> Adjustments to Windows </h3></div>
 **Reboot your machine**. Not restarting each day can cause applications and processes to pile up in the Task Manager and, because of this, you can expect slow performance. It is best to start with a clean slate and reboot the machine.
 If you are in ArcMap all day long it is best to restart the computer at lunch to clean out the memory.
 Restart your computer at the start of each day for peak performance; restarting a PC is a good way to clear out its memory and ensure that any errant processes and services that started running get shut down. 
@@ -77,7 +75,8 @@ This will give ArcMap priority over other programs that are running especially i
 Priority on other Arc Processes may also be changed to High if needed.
  ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/windows_task_manager.jpg)
 
-### Adjustments in Advanced ArcMap Settings
+<h3 id="C2"><div align="center"><b>Adjustments in Advanced ArcMap Settings
+</b></div> </h3>
 
 **Start ‘AdvancedArcMapSettings.exe’** in the Utilities folder of Desktop10.3 as indicated below.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/advanced_arcmap_settings.jpg)
@@ -104,7 +103,7 @@ In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so tha
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/arcgis_connection_properties.jpg)
 
  
-### **Adjustments to ARC Catalog Settings**
+<h3 id="C3"><div align="center"><b>Adjustments to ArcCatalog Settings</b></div> </h3>
 **You can change your home folder in ArcMap/Catalog view.** (Not Arc Catalog).
 At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. You can set a new location for your Home Folder by clicking the browse button and navigating to your desired location. Put the home folder on your extra internal drive or the C: drive for faster response.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/catalog_options_home_folder.jpg)
@@ -159,7 +158,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 
 
  
-### **Adjustments to the Geoprocessing Environments Settings**
+<div align="center"><h3 id="C4"><b>Adjustments to the ArcMap Geoprocessing Environments Settings</b<></h3></div>
 
 **Copy the default.gdb** to another local drive or C drive.
 * 	Copy the database and paste it twice into the local drive and rename the two databases as ‘Default’ and ‘Scratch’.
@@ -183,7 +182,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
  
 
 
-### **Adjustments to ArcMap Options**
+<h3 id="C5"><div align="center"><b>Adjustments to ArcMap Options</b></div></h3>
 
 Click Customize > ArcMap Options.
 **In the ‘General’ tab**
@@ -223,7 +222,7 @@ This will improve loading time because it is not searching for every kind of fil
 
 
  
-### **Other Best Practices**
+<div align="center"><h3 id="C6"><b>Other Best Practices<b></h3></div>
 
 **Put all data on a local drive with the fewest folders and files.**
 * 	ArcMap is programmed to check the validity of all folder connections in the paths in the specific connection.
@@ -288,9 +287,11 @@ Analyzing your map helps you to improve the drawing performance of your ArcMap d
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/analyze_map.jpg)
 
 There are three types of messages in the Prepare window:
-* **Error  **
-* **Warning  **
-* **Message **  
+<ul>
+<li><b>Error</b></li>
+<li><b>Warning</b></li>
+<li><b>Message</b></li>
+</ul> 
 
 You can right-click each message to get a quick suggestion on how you can address that specific issue. This will also give you access to a help topic with more information, such as additional repair options. The item in bold in each list will provide the default approach for addressing each issue.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster/prepare_window.jpg)
@@ -361,7 +362,7 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
     * 	   Identify supported image return type.
 
 
-### **Other new ArcMap functions**
+<h3 id="C7"><div align="center"><b>Other New ArcMap functions </b></div> </h3>
 
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 

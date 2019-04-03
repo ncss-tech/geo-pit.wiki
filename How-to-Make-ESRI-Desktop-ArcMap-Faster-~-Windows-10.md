@@ -165,7 +165,7 @@ In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so tha
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcgis_connection_properties.jpg)
 
 <div align="center"><b>Adjustments to ArcCatalog Settings</b></div>
-**You can change your home folder in ArcMap/Catalog view.** (Not ArcCatalog).
+<b>You can change your home folder in ArcMap/Catalog view.</b> (Not ArcCatalog).
 At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. You can set a new location for your Home Folder by clicking the browse button and navigating to your desired location. Put the home folder on your extra internal drive or the C: drive for faster response.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_catalog_options.jpg)
@@ -203,10 +203,12 @@ At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through th
 
 
 **Compress File Geodatabase.**
-•	Compress the file geodatabase for faster analysis and storage use.
-As a geodatabase is edited over time, the adds and deletes tables increase in size. The Compress geoprocessing tool removes edits not referenced by a version and compresses edits common to all versions back to the business table, thereby increasing the performance of the geodatabase.
-•	Rebuilding indexes
-Your indexes may become fragmented after geodatabase compression. Running the Rebuild Indexes tool may therefore offer a small performance boost. 
+<ul>
+<li>	Compress the file geodatabase for faster analysis and storage use.
+As a geodatabase is edited over time, the adds and deletes tables increase in size. The Compress geoprocessing tool removes edits not referenced by a version and compresses edits common to all versions back to the business table, thereby increasing the performance of the geodatabase.</li>
+<li>	Rebuilding indexes
+Your indexes may become fragmented after geodatabase compression. Running the Rebuild Indexes tool may therefore offer a small performance boost. </li>
+</ul>
 
 
 

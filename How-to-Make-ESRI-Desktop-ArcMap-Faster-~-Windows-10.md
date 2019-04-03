@@ -413,9 +413,11 @@ Analyzing your map helps you to improve the drawing performance of your ArcMap d
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/analyze_map.jpg)
 
 There are three types of messages in the Prepare window:
-**Error**
-**Warning**
-**Message**  
+<ul>
+<li><b>Error</b></li>
+<li><b>Warning</b></li>
+<li><b>Message</b></li>
+</ul>
 You can right-click each message to get a quick suggestion on how you can address that specific issue. This will also give you access to a help topic with more information, such as additional repair options. The item in bold in each list will provide the default approach for addressing each issue.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/analyze_map_issue.jpg)
@@ -445,29 +447,29 @@ Figure to the right show time to display different file types; shape files are t
 
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  Many of these you may never encounter using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
 
-<dl>
-   <dt>Less is more. Turn off all unnecessary layers </dt>
+<ul>
+   <li>Less is more. Turn off all unnecessary layers </li>
    <dd>oStart simple.</dd>
    <dd>oUse field visibility.</dd>
-   <dt>Use scale dependencies:</dt>
+   <li>Use scale dependencies:</li>
    <dd>o Display appropriate data for the given scale. </dd>
    <dd>o Display the same number of features at all scales.</dd>
-<dt> 	Select the appropriate point representation:</dt>
+<li> 	Select the appropriate point representation:</li>
 <dd>o	Use single-layer simple or character markers.</dd>
 <dd>o	Use Enhanced Metafiles instead of bitmaps.</dd>
 <dd>o	Use integer fields for symbol values.</dd>
 <dd>o	Avoid halos, complex shapes, and masking.</dd>
-<dt>	Select the appropriate lines and polygons:</dt>
+<li>	Select the appropriate lines and polygons:</li>
 <dd>o	Use the ESRI Optimized style.</dd>
 <dd>o	Avoid cartographic lines and polygon outlines.</dd>
-<dt>	Use appropriate text and labeling:</dt>
+<li>	Use appropriate text and labeling:</li>
 <dd>o	Use annotation instead of labels.</dd>
 <dd>o	Use indexed fields.</dd>
 <dd>o	Use label and feature conflict weights sparingly.</dd>
 <dd>o	Avoid special effects (fill patterns, halos, callouts, and back grounds).</dd>
 <dd>o	Avoid very large text size (60+ pts).</dd>
 <dd>o	Avoid Maplex for dynamic labeling (avoid over-use).</dd>
-<dt>	Image parameters:</dt>
+<li>	Image parameters:</li>
 <dd>o	Limit the maximum image size per request.</dd>
 <dd>o	Limit the maximum number of rasters per mosaic.</dd>
 <dd>o	Select the optimum resampling method.</dd>
@@ -476,17 +478,17 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
 <dd>o	Use the optimum compression method.</dd>
 <dd>o	Set the optimum compression quality.</dd>
 <dd>o	Set the optimum mosaic method.</dd>
-<dt> 	Catalog parameters:</dt>
+<li> 	Catalog parameters:</li>
 <dd>o	Limit the maximum number of records returned per request (mosaic dataset only).</dd>
 <dd>o	Select the appropriate metadata level.</dd>
 <ul>	Basic, full, or none</ul>
-<dt>	Set the appropriate allowed fields (mosaic dataset only).</dt>
-<dt>	Download parameters:</dt>
+<li>	Set the appropriate allowed fields (mosaic dataset only).</li>
+<li>	Download parameters:</li>
 <dd>o	Select appropriate output and virtual directories.</dd>
 <dd>o	Identify supported image return type. </dd>
-</dl>
+</ul>
 
-<b>Other new ArcMap functions </b>
+<div align="center"><b>Other new ArcMap functions </b></div>
 
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 

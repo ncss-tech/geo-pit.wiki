@@ -1,16 +1,16 @@
 Compiled by Kevin Godsey
 
 # **Table of Contents**
-1.	Adjustments to Windows
-2.	Adjustments in Advanced ArcMap Settings
-3.	Adjustments to ARC Catalog Settings
-4.	Adjustments to ArcMap Geoprocessing Settings
-5.	Adjustments to ArcMap Option Settings
-6.	General Practices for ArcMap
-7.	Other New Functions
-8.	Appendix
 
-### **Adjustments to Windows**
+<div align="left"><a href="#C1">1.	Adjustments to Windows </a></div>
+<div align="left"><a href="#C2">2.	Adjustments in Advanced ArcMap Settings</a></div>
+<div align="left"><a href="#C3">3.	Adjustments to ArcCatalog Settings</a></div>
+<div align="left"><a href="#C4">4.	Adjustments to ArcMap Geoprocessing Settings</a></div>
+<div align="left"><a href="#C5">5.	Adjustments to ArcMap Options</a></div>
+<div align="left"><a href="#C6">6.	Other Best Practices</a></div>
+<div align="left"><a href="#C7">7.	Other New ArcMap Functions</a></div>
+
+<h3 id="C1"> Adjustments to Windows </h3>
 
 <b>Remove all extraneous programs from the main menu screen. </b>
 All the large boxes on the righthand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the taskbar at the bottom of the screen. 
@@ -136,8 +136,8 @@ Priority on other Arc Processes may also be changed to High if needed.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/high_priority.jpg)
  
-<div align="center"><b>Adjustments in Advanced ArcMap Settings
-</b></div>
+<h3 id="C2"><div align="center"><b>Adjustments in Advanced ArcMap Settings
+</b></div> </h3>
 
 
 **Start ‘AdvancedArcMapSettings.exe’** in the Utilities folder of Desktop10.5 as indicated below.  These need to be changed by your administrator.
@@ -164,7 +164,7 @@ In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so tha
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcgis_connection_properties.jpg)
 
-<div align="center"><b>Adjustments to ArcCatalog Settings</b></div>
+<h3 id="C3"><div align="center"><b>Adjustments to ArcCatalog Settings</b></div> </h3>
 <b>You can change your home folder in ArcMap/Catalog view.</b> (Not ArcCatalog).
 At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. You can set a new location for your Home Folder by clicking the browse button and navigating to your desired location. Put the home folder on your extra internal drive or the C: drive for faster response.
 
@@ -227,7 +227,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
 
 
 
-**Adjustments to the Geoprocessing Environments Settings**
+<div align="center"><h3 id="C4"><b>Adjustments to the ArcMap Geoprocessing Environments Settings</b<></h3></div>
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/geoprocessing_options.jpg)
 
@@ -277,7 +277,7 @@ Within the feature class setting for the “MUPOLYGON” “Add” an index for 
  ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/environement_setting_parallel_processing.jpg)
 
 
-<div align="center"><b>Adjustments to ArcMap Options</b></div>
+<h3 id="C5"><div align="center"><b>Adjustments to ArcMap Options</b></div></h3>
 
 Click Customize > ArcMap Options.
 
@@ -346,7 +346,7 @@ Setting the auto cache will speed up vector data editing in a map scale extent.
  ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/data_frame_prop1.jpg)
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/data_frame_prop.jpg)
 
-**Other Best Practices**
+<div align="center"><h3 id="C6"><b>Other Best Practices<b></h3></div>
 
 **Put all data on a local drive with the fewest folders and files.**
 * 	ArcMap is programmed to check the validity of all folder connections in the paths in the specific connection.
@@ -488,7 +488,7 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
 <dd>o	Identify supported image return type. </dd>
 </ul>
 
-<div align="center"><b>Other new ArcMap functions </b></div>
+<h3 id="C7"><div align="center"><b>Other New ArcMap functions </b></div> </h3>
 
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 

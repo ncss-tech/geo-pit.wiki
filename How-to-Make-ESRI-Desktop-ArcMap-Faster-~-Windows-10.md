@@ -131,13 +131,16 @@ Right screen shot show the changes.
 
 **Set Process to high priority:** In Task manager on the ‘Processes tab’, right click on ‘ArcGISCacheMgr.exe*32’ and set the priority to “high” if you have multiple programs running simultaneously.
 This will give ArcMap priority over other programs that are running especially if any of your layers are being accessed over the internet and Outlook is trying to download mail.
+
 Priority on other Arc Processes may also be changed to High if needed.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/high_priority.jpg)
  
-**Adjustments in Advanced ArcMap Settings**
+<div align="center"><b>Adjustments in Advanced ArcMap Settings
+</b></div>
 
-Start ‘AdvancedArcMapSettings.exe’ in the Utilities folder of Desktop10.5 as indicated below.  These need to be changed by your administrator.
+
+**Start ‘AdvancedArcMapSettings.exe’** in the Utilities folder of Desktop10.5 as indicated below.  These need to be changed by your administrator.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting.jpg)
 

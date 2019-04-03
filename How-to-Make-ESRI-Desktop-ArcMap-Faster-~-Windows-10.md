@@ -10,7 +10,7 @@ Compiled by Kevin Godsey
 <div align="left"><a href="#C6">6.	Other Best Practices</a></div>
 <div align="left"><a href="#C7">7.	Other New ArcMap Functions</a></div>
 
-<h3 id="C1"> Adjustments to Windows </h3>
+<div align="center"><h3 id="C1"> Adjustments to Windows </h3></div>
 
 <b>Remove all extraneous programs from the main menu screen. </b>
 All the large boxes on the righthand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the taskbar at the bottom of the screen. 

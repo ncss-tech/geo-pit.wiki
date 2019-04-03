@@ -30,7 +30,9 @@ Restarting closes all the software running on your PC—not only the programs yo
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/task_manager.jpg)
 
 If you keep so many programs, e mail messages, and websites open that you think restarting is a hassle, that's probably a sign you should restart your PC. The more things you have open and the longer you keep them running, the greater the chances your PC will bog down and eventually run low on memory.
+<div align="center">
 **Windows setting**
+</div>
 **Set Performance options:** In settings type Performance in search window and click on Adjust the appearance and performance of windows.  “Adjust for best performance” or check mark ‘Custom’ and click on smooth edge of screen fonts.  This will make the fonts on the screen more legible.  
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/performance_setting1.jpg)

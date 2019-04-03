@@ -160,11 +160,11 @@ In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 msecs, so tha
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting_data_frame.jpg)
 
-**Do not check for GIS connection:**You can right click on the globe icon in the task window and check mark the never check ARCGIS on line. If you do not use the service. This may not make a significant difference on faster machines and fast internet connections.
+<b>Do not check for GIS connection:</b>You can right click on the globe icon in the task window and check mark the never check ARCGIS on line. If you do not use the service. This may not make a significant difference on faster machines and fast internet connections.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcgis_connection_properties.jpg)
 
-**Adjustments to ArcCatalog Settings**
+<div align="center"><b>Adjustments to ArcCatalog Settings</b></div>
 **You can change your home folder in ArcMap/Catalog view.** (Not ArcCatalog).
 At the ArcGIS 10.1 release, you can redirect your Default Geodatabase through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. You can set a new location for your Home Folder by clicking the browse button and navigating to your desired location. Put the home folder on your extra internal drive or the C: drive for faster response.
 

@@ -413,8 +413,8 @@ Analyzing your map helps you to improve the drawing performance of your ArcMap d
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/analyze_map.jpg)
 
 There are three types of messages in the Prepare window:
-**Error  **
-**Warning  **
+**Error**
+**Warning**
 **Message**  
 You can right-click each message to get a quick suggestion on how you can address that specific issue. This will also give you access to a help topic with more information, such as additional repair options. The item in bold in each list will provide the default approach for addressing each issue.
 

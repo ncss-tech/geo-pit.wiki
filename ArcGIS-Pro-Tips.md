@@ -15,4 +15,5 @@
 <b>Options > Application > Display</b>
 
 *  Set the local cache...locally on computer instead of a server. 
+*  Periodically clear the cache.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/arcpro/local_cache.PNG)

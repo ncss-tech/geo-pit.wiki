@@ -523,5 +523,5 @@ The Object Data Tool will show you the GIS attributes that have been embedded in
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/object_data_tool.jpg)
 
 Additional Resources:
-[ArcMap Tips and Tricks: The 7 Golden Rules](http://gisgeography.com/arcmap-tips-and-tricks-golden-rules/)
-[How to Make ESRI Desktop ArcMap Faster](https://github.com/ncss-tech/geo-pit/wiki/How-to-Make-ESRI-Desktop-ArcMap-Faster)
+* [ArcMap Tips and Tricks: The 7 Golden Rules](http://gisgeography.com/arcmap-tips-and-tricks-golden-rules/)
+* [How to Make ESRI Desktop ArcMap Faster](https://github.com/ncss-tech/geo-pit/wiki/How-to-Make-ESRI-Desktop-ArcMap-Faster)

@@ -521,3 +521,7 @@ Export your map to PDF and open it in your default PDF reader (often Adobe Reade
 The Object Data Tool will show you the GIS attributes that have been embedded in the PDF document. Just double-click on the feature of interest and the attributes will show in the window on the left.
 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/object_data_tool.jpg)
+
+Additional Resources:
+[ArcMap Tips and Tricks: The 7 Golden Rules](http://gisgeography.com/arcmap-tips-and-tricks-golden-rules/)
+[How to Make ESRI Desktop ArcMap Faster](https://github.com/ncss-tech/geo-pit/wiki/How-to-Make-ESRI-Desktop-ArcMap-Faster)

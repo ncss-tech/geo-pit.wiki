@@ -13,7 +13,7 @@ Compiled by Kevin Godsey
 <div align="left"><a href="#C7">7.	Other New ArcMap Functions</a></div>
 
 <div align="center"><h3 id="C1"> Adjustments to Windows </h3></div>
-**Reboot your machine**. Not restarting each day can cause applications and processes to pile up in the Task Manager and, because of this, you can expect slow performance. It is best to start with a clean slate and reboot the machine.
+<b>Reboot your machine</b>. Not restarting each day can cause applications and processes to pile up in the Task Manager and, because of this, you can expect slow performance. It is best to start with a clean slate and reboot the machine.
 If you are in ArcMap all day long it is best to restart the computer at lunch to clean out the memory.
 Restart your computer at the start of each day for peak performance; restarting a PC is a good way to clear out its memory and ensure that any errant processes and services that started running get shut down. 
 

@@ -1,5 +1,7 @@
 Compiled by Kevin Godsey 
 
+[How to Make ESRI Desktop ArcMap Faster ~ Windows 10](https://github.com/ncss-tech/geo-pit/wiki/How-to-Make-ESRI-Desktop-ArcMap-Faster-~-Windows-10)
+
 <div align="left"><a href="#C1">1.	Adjustments to Windows </a></div>
 <div align="left"><a href="#C2">2.	Adjustments in Advanced ArcMap Settings</a></div>
 <div align="left"><a href="#C3">3.	Adjustments to ArcCatalog Settings</a></div>

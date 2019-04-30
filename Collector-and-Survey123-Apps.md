@@ -6,10 +6,13 @@ A survey can be created in Survey123 web wizard or downloaded software. There is
 Collector and Survey123 provide a way to collaborate and share data utilizing ArcGIS Online.  These could be used for collecting transect, pedon, or OSD data. They could also be used for capturing location of water data loggers and metadata information or issues in the field that could be used for a future project. 
 
 * add - now() - to default column for date/time
-* add - username or email - auto fill when signed in 
+* add - property("username") - to calculation column- auto fill when signed in 
 * can read a barcode
-* for latitude or longitude - pulldata("@geopoint", ${location}, "y or x")
-* convert inches to centimeters - 2.54 *${column}
+* for latitude or longitude - pulldata("@geopoint", ${location}, "y or x") 
+ **pulldata("@geopoint",${geopoint},"y")
+ **pulldata("@geopoint",${geopoint},"x")
+* convert inches to centimeters - 2.54*${column_name}
+* set domain drop down columns "appearance" column to 'minimal'
 
 Requirements: 
 * 	ArcGIS online user account & added to the group
@@ -20,4 +23,5 @@ Map Package can be created with ‘Tile Package Kreator.’ The map packages can
 Vector tile package draws and labels vector data quickly in ArcGIS Online. The current problem is that it can be the only layer in the map on ArcGIS Online and does not work with Survey123 and Collector. Hopefully, they will make it more functional in the future. It is more functional in ArcPro and works with other layers. 
 
 
-[Survey123 YouTube](https://www.youtube.com/playlist?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-)
+* [Connecting to AGOL in ArcMap](https://new.cloudvault.usda.gov/index.php/s/62nTxc9EKXqyrKf)
+* [Survey123 YouTube](https://www.youtube.com/playlist?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-)

@@ -449,8 +449,8 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
 
 <ul>
    <li>Less is more. Turn off all unnecessary layers </li>
-   <dd>oStart simple.</dd>
-   <dd>oUse field visibility.</dd>
+   <dd>o Start simple.</dd>
+   <dd>o Use field visibility.</dd>
    <li>Use scale dependencies:</li>
    <dd>o Display appropriate data for the given scale. </dd>
    <dd>o Display the same number of features at all scales.</dd>

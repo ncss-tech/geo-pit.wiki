@@ -8,6 +8,12 @@ It’s best to create the form in Survey123 Connect verses on the website, so th
 
 Collector and Survey123 provide a way to collaborate and share data utilizing ArcGIS Online.  These could be used for collecting transect, pedon, or OSD data. They could also be used for capturing location of water data loggers and metadata information or issues in the field that could be used for a future project. 
 
+<b>Requirements for ArcGIS Online Account (AGOL):</b>
+<ul>
+<li>	ArcGIS online user account & added to the group </li>
+<li>	Phone or tablet with wireless accessibility, if in the field – ability to work offline with the Collector App</li>
+</ul>
+
 <b>Survey123 Connect Column Tips:</b>
 <ul>
 <li> add - now() - to default column for date/time</li>
@@ -19,11 +25,7 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 <li> convert inches to centimeters - 2.54*${column_name}</li>
 <li> set domain drop down columns "appearance" column to 'minimal'</li>
 </ul>
-<ul>
-<b>Requirements:</b>
-<li>	ArcGIS online user account & added to the group </li>
-<li>	Phone or tablet with wireless accessibility, if in the field – ability to work offline with the Collector App</li>
-</ul>
+
 
 Map Packages can be created with ‘Tile Package Kreator.’ The map packages can be loaded on a smart device to provide functionality in the field without service for Survey123. 
 

@@ -7,6 +7,9 @@ Help files can be found by accessing the other tabs.
 Help files can be found in the Wiki tab.
 
 <ul>
+<li><a href="https://github.com/ncss-tech/geo-pit/wiki/ArcGIS-Pro-Tips">ArcGIS Pro Tips</a></li>
+</ul>
+<ul>
 <li><a href="https://github.com/ncss-tech/geo-pit/wiki/Collector-and-Survey123-Apps">Collector and Survey123 Apps</a></li>
 </ul>
 <ul>

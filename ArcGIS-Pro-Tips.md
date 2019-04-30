@@ -17,3 +17,9 @@
 *  Set the local cache...locally on computer instead of a server. 
 *  Periodically clear the cache.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/arcpro/local_cache.PNG)
+
+<b>Customize Quick Access Toolbar</b>
+
+* Click the down arrow at top left and add tools for quick access to'Quick Access Toolbar.'
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/arcpro/customize_quick_access_toolbar.PNG)

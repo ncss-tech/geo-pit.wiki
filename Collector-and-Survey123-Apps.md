@@ -7,6 +7,8 @@ A survey can be created in Survey123 web wizard or Survey123 Connect software. T
 It’s best to create the form in Survey123 Connect verses on the website, so that calculations can be added. Another option is to create a feature class in ArcGIS with all the columns and domains, upload to AGOL, and use the Feature Service option when creating a New Survey in Survey123 Connect. It will use automatically add all the column information with the dropdown domains. Then, that feature service can be used in Survey123 and Collector.  
 
 Collector and Survey123 provide a way to collaborate and share data utilizing ArcGIS Online.  These could be used for collecting transect, pedon, or OSD data. They could also be used for capturing location of water data loggers and metadata information or issues in the field that could be used for a future project. 
+
+<b>Tips:</b>
 <ul>
 <li> add - now() - to default column for date/time</li>
 <li>add - property("username") - to calculation column- auto fill when signed in </li>

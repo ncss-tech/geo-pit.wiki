@@ -8,7 +8,7 @@ It’s best to create the form in Survey123 Connect verses on the website, so th
 
 Collector and Survey123 provide a way to collaborate and share data utilizing ArcGIS Online.  These could be used for collecting transect, pedon, or OSD data. They could also be used for capturing location of water data loggers and metadata information or issues in the field that could be used for a future project. 
 
-<b>Tips:</b>
+<b>Survey123 Connect Column Tips:</b>
 <ul>
 <li> add - now() - to default column for date/time</li>
 <li>add - property("username") - to calculation column- auto fill when signed in </li>

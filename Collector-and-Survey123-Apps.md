@@ -15,6 +15,8 @@ Soil Scientist have used ESRI’s <a href="https://www.esri.com/en-us/arcgis/pro
 <div align="left"><h3 id="C2">Survey123 Web Wizard</h3></div>
 A survey can be created in Survey123 web wizard or Survey123 Connect software. There is a list of common questions to choose from. Questions can be added to the form and modified for convenience. Some options include Single line or Multiline text, single or multiple choice, dropdown, date, and image attachment. There are also several themes to choose from. Some analysis options with each question on the website include, histograms, bar or pie charts, and maps. The data tab shows a map and attribute table with options to download CSV, shapefile or file geodatabase. 
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/survey123_collector/S123_web_resize.png)
+
 <div align="left"><h3 id="C3">Survey123 Connect</h3></div>
 It’s best to create the form in <a href="https://www.esri.com/en-us/arcgis/products/survey123/resources">Survery123 Connect</a> verses on the website, so that calculations can be added. It can also be set to calculate the latitude and longitude from the geopoint. It uses excel to create the form. It has worked best to only make the form display only what the user will enter in the field. The other information can be entered in office. Those columns can be hidden until they are exported out to excel. Another option is to create a feature class in ArcGIS with all the columns and domains, upload to AGOL, and use the Feature Service option when creating a New Survey in Survey123 Connect. It will use automatically add all the column information with the dropdown domains. Then, that feature service can be used in Survey123 and Collector.  
 
@@ -48,9 +50,10 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 </ul>
 
 <div align="left"><h3 id="C7">Tile Package Kreator</h3></div>
+<p>
 Map Packages can be created with <a href="https://github.com/Esri/TilePackageKreator">Tile Package Kreator</a>. The map packages can be loaded on a smart device to provide functionality in the field without service for Survey123 and Collector. Also, requires <a href="https://www.esri.com/en-us/arcgis/products/appstudio-for-arcgis">AppStudio for ArcGIS</a> to be installed. 
+</p>
 
-
-
+<b>Links</b>
 * [Connecting to AGOL in ArcMap](https://new.cloudvault.usda.gov/index.php/s/62nTxc9EKXqyrKf)
 * [Survey123 YouTube](https://www.youtube.com/playlist?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-)

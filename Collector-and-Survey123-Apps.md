@@ -6,6 +6,8 @@ A survey can be created in Survey123 web wizard or Survey123 Connect software. T
 
 It’s best to create the form in [Survery123 Connect](https://www.esri.com/en-us/arcgis/products/survey123/resources) verses on the website, so that calculations can be added. It can also be set to calculate the latitude and longitude from the geopoint. It uses excel to create the form. It has worked best to only make the form display only what the user will enter in the field. The other information can be entered in office. Those columns can be hidden until they are exported out to excel. Another option is to create a feature class in ArcGIS with all the columns and domains, upload to AGOL, and use the Feature Service option when creating a New Survey in Survey123 Connect. It will use automatically add all the column information with the dropdown domains. Then, that feature service can be used in Survey123 and Collector.  
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/survey123_collector/survey123_excel_calculations_resize.png)
+
 Collector and Survey123 provide a way to collaborate and share data utilizing ArcGIS Online.  These could be used for collecting transect, pedon, or OSD data. They could also be used for capturing location of water data loggers and metadata information or issues in the field that could be used for a future project. 
 
 <b>Requirements for ArcGIS Online (AGOL):</b>

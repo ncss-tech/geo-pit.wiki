@@ -42,7 +42,7 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 <li> add - now() - to default column for date/time</li>
 <li>add - property("username") - to calculation column- auto fill when signed in </li>
 <li> can read a barcode</li>
-<li> extract information from the geopoint - for latitude or longitude - pulldata("@geopoint", ${location}, "y or x") </li>
+<li> extract information from the geopoint - enter in calculation column - for latitude or longitude - pulldata("@geopoint", ${location}, "y or x") </li>
  <dd>o pulldata("@geopoint",${geopoint},"y")</dd>
  <dd>o pulldata("@geopoint",${geopoint},"x")</dd>
  <dd>o pulldata("@geopoint",${location},"horizontalAccuracy")</dd>

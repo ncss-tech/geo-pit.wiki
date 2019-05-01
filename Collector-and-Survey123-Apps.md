@@ -50,7 +50,6 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 <div align="left"><h3 id="C7">Tile Package Kreator</h3></div>
 Map Packages can be created with <a href="https://github.com/Esri/TilePackageKreator">Tile Package Kreator</a>. The map packages can be loaded on a smart device to provide functionality in the field without service for Survey123 and Collector. Also, requires <a href="https://www.esri.com/en-us/arcgis/products/appstudio-for-arcgis">AppStudio for ArcGIS</a> to be installed. 
 
-Vector tile package draws and labels vector data quickly in ArcGIS Online. The current problem is that it can be the only layer in the map on ArcGIS Online and does not work with Survey123 and Collector. Hopefully, they will make it more functional in the future. It is more functional in ArcPro and works with other layers. 
 
 
 * [Connecting to AGOL in ArcMap](https://new.cloudvault.usda.gov/index.php/s/62nTxc9EKXqyrKf)

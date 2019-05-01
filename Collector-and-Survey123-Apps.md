@@ -42,9 +42,18 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 <li> add - now() - to default column for date/time</li>
 <li>add - property("username") - to calculation column- auto fill when signed in </li>
 <li> can read a barcode</li>
-<li> for latitude or longitude - pulldata("@geopoint", ${location}, "y or x") </li>
+<li> extract information from the geopoint - for latitude or longitude - pulldata("@geopoint", ${location}, "y or x") </li>
  <dd>o pulldata("@geopoint",${geopoint},"y")</dd>
  <dd>o pulldata("@geopoint",${geopoint},"x")</dd>
+ <dd>o pulldata("@geopoint",${location},"horizontalAccuracy")</dd>
+ <dd>o pulldata("@geopoint",${location},"UTM.zone")</dd>
+ <dd>o pulldata("@geopoint",${location},"UTM.zone")</dd>
+ <dd>o pulldata("@geopoint",${location},"UTM.text")</dd>
+ <dd>o pulldata("@geopoint",${location},"UTM.easting")</dd>
+ <dd>o pulldata("@geopoint",${location},"UTM.northing")</dd>
+ <dd>o pulldata("@geopoint",${location},"DD.text")</dd>
+ <dd>o pulldata("@geopoint",${location},"DMS.text")</dd>
+ <dd>o pulldata("@geopoint",${location},"DDM.text")</dd>
 <li> convert inches to centimeters - 2.54*${column_name}</li>
 <li> set domain drop down columns "appearance" column to 'minimal'</li>
 </ul>

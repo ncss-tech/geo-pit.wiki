@@ -26,3 +26,9 @@
 
 
 [ArcGIS Pro YouTube](https://www.youtube.com/playlist?list=PLUGXHxi9WMNJ-CsJyfqwCYGQcdd89_8AR)
+
+Editing Tips:
+* Split Tool: Check the box "Allow splitting without a selection." Then, do the cut without selecting. 
+* Reshape Tool: Check the box "Allow reshaping without a selection." Then, do the reshaping without selecting.
+* Verify that soils is the only editable (click on the pencil) layer in Contents. 
+* Verify snapping is checked on.

@@ -4,8 +4,10 @@
 <div align="left"><a href="#C3">3.	Survey123 Connect Settings</a></div>
 <div align="left"><a href="#C4">4.	Requirements for ArcGIS Online (AGOL)</a></div>
 <div align="left"><a href="#C5">5.	Getting Started</a></div>
-<div align="left"><a href="#C6">6.	Survey123 Connect Column Tips</a></div>
-<div align="left"><a href="#C7">7.	Tile Package Kreator</a></div>
+<div align="left"><a href="#C6">6.	Survey123 Tips</a></div>
+<div align="left"><a href="#C7">7.	Survey123 Connect Setup Column Tips</a></div>
+<div align="left"><a href="#C8">8.	Tile Package Kreator</a></div>
+<div align="left"><a href="#C9">9.	Links</a></div>
 
 <div align="left"><h3 id="C1">Collector and Survey123 </h3></div>
 Soil Scientist have used ESRI’s <a href="https://www.esri.com/en-us/arcgis/products/collector-for-arcgis/resources">Collector</a> and <a href="https://www.esri.com/en-us/arcgis/products/survey123/overview">Survery123</a> Apps for collecting data in the field. The apps work on iOS, Android, and Windows 10 smart devices. The Collector App provides the ability to collect and update information in the field as a point or line feature class.  It also has the ability to take data offline, when all feature layers and maps are marked to sync offline. Survey123 is designed to answer survey questions, it can include one geopoint location. It can be setup to select prepopulated answers and only show options based on your answers to previous questions. The survey data can be submitted as completed or saved and submitted at the user’s convenience. The point feature class can be added to the Collector app to use in conjuncture together. The feature layers can also be added and edited, if necessary, in ArcMap or ArcGIS Pro. 
@@ -37,7 +39,11 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 <li> Download the map or survey onto the smart device </li>
 </ul>
 
-<div align="left"><h3 id="C6"><b>Survey123 Connect Column Tips:</b></h3></div>
+<div align="left"><h3 id="C6"><b>Survey123 Tips:</b></h3></div>
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/survey123_collector/S123_gps_locator_resize.png)
+
+<div align="left"><h3 id="C7"><b>Survey123 Connect Setup Column Tips:</b></h3></div>
 <ul>
 <li> add - now() - to default column for date/time</li>
 <li>add - property("username") - to calculation column- auto fill when signed in </li>
@@ -58,11 +64,13 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 <li> set domain drop down columns "appearance" column to 'minimal'</li>
 </ul>
 
-<div align="left"><h3 id="C7">Tile Package Kreator</h3></div>
+<div align="left"><h3 id="C8">Tile Package Kreator</h3></div>
 <p>
 Map Packages can be created with <a href="https://github.com/Esri/TilePackageKreator">Tile Package Kreator</a>. The map packages can be loaded on a smart device to provide functionality in the field without service for Survey123 and Collector. Also, requires <a href="https://www.esri.com/en-us/arcgis/products/appstudio-for-arcgis">AppStudio for ArcGIS</a> to be installed. 
 </p>
 
-<b>Links</b>
-* [Connecting to AGOL in ArcMap](https://new.cloudvault.usda.gov/index.php/s/62nTxc9EKXqyrKf)
-* [Survey123 YouTube](https://www.youtube.com/playlist?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-)
+<div align="left"><h3 id="C9">Links</h3></div>
+<ul>
+<li><a href="https://new.cloudvault.usda.gov/index.php/s/62nTxc9EKXqyrKf"> Connecting to AGOL in ArcMap</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-">Survey123 YouTube </a></li>
+</ul>

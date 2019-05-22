@@ -18,7 +18,7 @@ Soil Scientist have used ESRI’s <a href="https://www.esri.com/en-us/arcgis/pro
 <div align="left"><h3 id="C2">Collector Tips</h3></div>
 <ul>
 <li>Soils layer can be added to an AGOL map to use in Collector. Add soils via using the <a href="http://casoilresource.lawr.ucdavis.edu/soil_web/kml/SoilWeb.kmz">SoilWeb Earth KML </a> file from <a href="https://casoilresource.lawr.ucdavis.edu/soilweb-apps/">SoilWeb</a>.</li>
-<li> There is also a soil feature layer called: <a href="http://arcg.is/1LSaKONRCS/"> Soil Data Mart Data Access Web Map Service </a> accessible on AGOL.</li>
+<li> There is also a soil feature layer called: <a href="http://www.arcgis.com/home/item.html?id=76127121b50247a49234ca46068b574a#overview"> Soil Data Mart Data Access Web Map Service </a> accessible on AGOL.</li>
 </ul>
 
 <div align="left"><h3 id="C3">Survey123 Web Wizard</h3></div>

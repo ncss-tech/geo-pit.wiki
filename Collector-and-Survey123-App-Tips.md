@@ -83,4 +83,4 @@ Map Packages can be created with <a href="https://github.com/Esri/TilePackageKre
 <li><a href="https://www.youtube.com/playlist?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-">Survey123 YouTube </a></li>
 </ul>
 
-<a href="mailto: alena.stephens@usda.gov?subject = Survey123 & Collector = Message">Send Email </a> for any suggestions. Thanks.
+<a href="mailto: alena.stephens@usda.gov?subject = Survey123 & Collector">Send Email </a> for any suggestions. Thanks.

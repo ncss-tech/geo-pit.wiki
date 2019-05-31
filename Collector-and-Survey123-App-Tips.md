@@ -73,7 +73,7 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 
 <div align="left"><h3 id="C9">Tile Package Kreator</h3></div>
 <p>
-Map Packages can be created with <a href="https://github.com/Esri/TilePackageKreator">Tile Package Kreator</a>. The map packages can be loaded on a smart device to provide functionality in the field without service for Survey123 and Collector. Also, requires <a href="https://www.esri.com/en-us/arcgis/products/appstudio-for-arcgis">AppStudio for ArcGIS</a> to be installed. 
+Map Packages can be created with <a href="https://github.com/Esri/TilePackageKreator">Tile Package Kreator</a>. The map packages can be loaded on a smart device to provide functionality in the field without service for Survey123 and Collector. Also, requires <a href="https://www.esri.com/en-us/arcgis/products/appstudio-for-arcgis">AppStudio for ArcGIS</a> to be installed. Probably, could just create the packages in ArcGIS Pro.
 </p>
 
 <div align="left"><h3 id="C10">Links</h3></div>
@@ -82,3 +82,5 @@ Map Packages can be created with <a href="https://github.com/Esri/TilePackageKre
 <li><a href="https://community.esri.com/groups/survey123/blog/2015/09/04/survey123-collector-and-geoform-a-quick-comparison">Survey123, Collector and GeoForm (a quick comparison)</a></li>
 <li><a href="https://www.youtube.com/playlist?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-">Survey123 YouTube </a></li>
 </ul>
+
+<a href="mailto: alena.stephens@usda.gov?subject = Feedback&body = Message">Send Email </a> for any suggestions. Thanks.

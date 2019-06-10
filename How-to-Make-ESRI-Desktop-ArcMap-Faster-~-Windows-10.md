@@ -358,7 +358,7 @@ Setting the auto cache will speed up vector data editing in a map scale extent.
 
 **Run large process in catalog**
 
-**Make joined field permanent and remove the join,** Joined fields slows down performance. Create a new field and use the calculator to move the data from the joined field to the permanent field.  Then remove the join.
+**Make joined field permanent and remove the join,** Joined fields slows down performance. Create a new field and use the calculator to move the data from the joined field to the permanent field.  Then remove the join. Adding the table to the file geodatabase, also helps performance. 
 
 **If ArcMap is taking a long time to load, try renaming the Normal template.**
 **Rename your Normal templates.** The normal template is the template that is automatically loaded from your user profile every time you launch ArcGIS for Desktop. It contains the UI customizations you have made, including toolbars, buttons, window placements, and more. These templates can become corrupt, so by renaming them, you will prompt the software to generate a new, default normal template. Here is how to rename your normal template in version 10: 

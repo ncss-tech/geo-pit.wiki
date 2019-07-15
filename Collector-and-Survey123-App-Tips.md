@@ -78,7 +78,7 @@ Map Packages can be created with <a href="https://github.com/Esri/TilePackageKre
 
 <div align="left"><h3 id="C10">Links</h3></div>
 <ul>
-<li><a href="https://new.cloudvault.usda.gov/index.php/s/62nTxc9EKXqyrKf"> Connecting to AGOL in ArcMap</a></li>
+<li><a href="https://new.cloudvault.usda.gov/index.php/s/62nTxc9EKXqyrKf"> Survey123, AGOL, & ArcMap</a></li>
 <li><a href="https://community.esri.com/groups/survey123/blog/2015/09/04/survey123-collector-and-geoform-a-quick-comparison">Survey123, Collector and GeoForm (a quick comparison)</a></li>
 <li><a href="https://www.youtube.com/playlist?list=PLUGXHxi9WMNJRwThekotVcxbZVdCAtWq-">Survey123 YouTube </a></li>
 </ul>

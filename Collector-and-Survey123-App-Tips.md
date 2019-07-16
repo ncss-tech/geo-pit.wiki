@@ -70,6 +70,8 @@ Collector and Survey123 provide a way to collaborate and share data utilizing Ar
 <li> convert inches to centimeters - 2.54*${column_name}</li>
 <li> set domain drop down columns "appearance" column to 'minimal'</li>
 </ul>
+<p>
+If there are any issues signing into Survey123 Connect, search for 'Credential Manager'.Click on 'Windows Credentials'. Find the 'Survey123...,' click the down arrow, and click on 'Remove'. </p>
 
 <div align="left"><h3 id="C9">Tile Package Kreator</h3></div>
 <p>

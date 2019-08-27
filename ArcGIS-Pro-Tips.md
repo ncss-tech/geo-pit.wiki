@@ -27,10 +27,16 @@
 <b>Editing Tips: </b>
 <ul>
 <li> Split Tool: Check the box "Allow splitting without a selection." Then, do the cut without selecting. </li>
-     <dd> o Currently, there is NO Cut Polygon tool, like ArcMap has. [The Work Around](https://community.esri.com/thread/238925-why-is-finish-part-grayed-out-while-editing-in-arcgis-pro) Essentially, have a line feature class in your editing session. Draw the line in that feature class . Use 'Finish Part' if multiple lines need added. Then, click 'Finish'. > Click on 'Split' > Click on 'By Feature' > The lines should still be selected > Click on 'Target Features' tab > Select the polygon that needs the split > Click on 'Split' > The polygons should have Split </dd>
+     <dd> o Currently, there is NO Cut Polygon tool, like ArcMap has. 
+
+[The Work Around](https://community.esri.com/thread/238925-why-is-finish-part-grayed-out-while-editing-in-arcgis-pro) 
+
+Essentially, have a line feature class in your editing session. Draw the line in that feature class . Use 'Finish Part' if multiple lines need added. Then, click 'Finish'. > Click on 'Split' > Click on 'By Feature' > The lines should still be selected > Click on 'Target Features' tab > Select the polygon that needs the split > Click on 'Split' > The polygons should have Split </dd>
 <li> Reshape Tool: Check the box "Allow reshaping without a selection." Then, do the reshaping without selecting.</li>
 <li>Verify that soils is the only editable (click on the pencil) layer in Contents. </li>
 <li> Verify snapping is checked on.</li>
 </ul>
-[ArcGIS Pro YouTube](https://www.youtube.com/playlist?list=PLUGXHxi9WMNJ-CsJyfqwCYGQcdd89_8AR)
+
+<b>Additional Resources: </b>
+* [ArcGIS Pro YouTube](https://www.youtube.com/playlist?list=PLUGXHxi9WMNJ-CsJyfqwCYGQcdd89_8AR)
 

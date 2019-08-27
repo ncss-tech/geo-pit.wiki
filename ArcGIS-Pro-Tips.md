@@ -31,7 +31,7 @@
 
 [The Work Around](https://community.esri.com/thread/238925-why-is-finish-part-grayed-out-while-editing-in-arcgis-pro) 
 
-Essentially, have a line feature class in your editing session. Draw the line in that feature class . Use 'Finish Part' if multiple lines need added. Then, click 'Finish'. > Click on 'Split' > Click on 'By Feature' > The lines should still be selected > Click on 'Target Features' tab > Select the polygon that needs the split > Click on the 'Split' button > The polygons should have Split </dd>
+Essentially, have a line feature class in your editing session. Draw the line in that feature class . Use 'Finish Part' if multiple lines need added. Then, click 'Finish'. > Click on 'Split' tool in 'Edit' tab > Click on 'By Feature' tab > The lines should still be selected > Click on 'Target Features' tab > Select the polygon that needs the split > Click on the 'Split' button > The polygons should have Split </dd>
 <li> Reshape Tool: Check the box "Allow reshaping without a selection." Then, do the reshaping without selecting.</li>
 <li>Verify that soils is the only editable (click on the pencil) layer in Contents. </li>
 <li> Verify snapping is checked on.</li>

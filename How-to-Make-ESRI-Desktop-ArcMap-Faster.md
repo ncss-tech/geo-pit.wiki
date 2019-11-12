@@ -244,28 +244,28 @@ Figure to the right show time to display different file types; shape files are t
 <h3 id="C4"><div align="center"><b>Summary list of best practices in ArcMap</b></div></h3>
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  You may never encounter many of these using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
 <ul>
-<li>•	Less is more. Turn off all unnecessary layers  </li>
+<li>	Less is more. Turn off all unnecessary layers  </li>
 <dd>o	Start simple. </dd>
 <dd>o	Use field visibility. </dd>
-<li>•	Use scale dependencies: </li>
+<li>	Use scale dependencies: </li>
 <dd>o	Display appropriate data for the given scale. </dd>
 <dd>o	Display the same number of features at all scales. </dd>
-<li>•	Select the appropriate point representation: </li>
+<li>	Select the appropriate point representation: </li>
 <dd>o	Use single-layer simple or character markers. </dd>
 <dd>o	Use Enhanced Metafiles instead of bitmaps. </dd>
 <dd>o	Use integer fields for symbol values. </dd>
 <dd>o	Avoid halos, complex shapes, and masking. </dd>
-<li>•	Select the appropriate lines and polygons: </li>
+<li>	Select the appropriate lines and polygons: </li>
 <dd>o	Use the ESRI Optimized style. </dd>
 <dd>o	Avoid cartographic lines and polygon outlines. </dd>
-<li>•	Use appropriate text and labeling: </li>
+<li>	Use appropriate text and labeling: </li>
 <dd>o	Use annotation instead of labels. </dd>
 <dd>o	Use indexed fields. </dd>
 <dd>o	Use label and feature conflict weights sparingly. </dd>
 <dd>o	Avoid special effects (fill patterns, halos, callouts, and back grounds). </dd>
 <dd>o	Avoid very large text size (60+ pts). </dd>
 <dd>o	Avoid Maplex for dynamic labeling (avoid over-use). </dd>
-<li>•	Image parameters: </li>
+<li>	Image parameters: </li>
 <dd>o	Limit the maximum image size per request. </dd>
 <dd>o	Limit the maximum number of Rasters per mosaic. </dd>
 <dd>o	Select the optimum resampling method. </dd>
@@ -274,35 +274,38 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
 <dd>o	Use the optimum compression method. </dd>
 <dd>o	Set the optimum compression quality. </dd>
 <dd>o	Set the optimum mosaic method. </dd>
-<li>•	Catalog parameters: </li>
+<li>	Catalog parameters: </li>
 <dd>o	Limit the maximum number of records returned per request (mosaic dataset only). </dd>
 <dd>o	Select the appropriate metadata level. </dd>
 <ul>	Basic, full, or none </ul>
-<li>•	Set the appropriate allowed fields (mosaic dataset only). </li>
-<li>•	Download parameters: </li>
+<li>	Set the appropriate allowed fields (mosaic dataset only). </li>
+<li>	Download parameters: </li>
 <dd>o	Select appropriate output and virtual directories. </dd>
 <dd>o   Identify supported image return type. </dd>
 </ul>
 
 <div align="center"><h3 id="C5"><b>Other New Functions<b></h3></div>
+<ul>
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 
-•	Open the feature class properties in a file geodatabase, navigate to fields and you’ll find out that you can now rename them or select a different data type.  Warning you can lose some data when changing data types.
+<li>	Open the feature class properties in a file geodatabase, navigate to fields and you’ll find out that you can now rename them or select a different data type.  Warning you can lose some data when changing data types. </li>
 
-2.	Export data table to Excel
+<b>2.	Export data table to Excel </b>
 You no longer must export the tabular data to dBase tables in ArcMap and then open them in EXCEL to save as CSV or XLS documents. Use the tool to convert the data straight to XLS! 
-3.	Creating PDF with location data imbedded.
 
+<b>3.	Creating PDF with location data embedded. </b>
+</ul>
+<ul>
 Next time, before exporting your map to PDF, try the following:
-•	In ArcMap navigate to File > Export Map
-•	Set the output format to PDF; switch to the ‘Advanced tab’ and make sure that the following options are selected:
-•	Export PDF layers and Feature Attributes
-•	‘Export Map Geo-reference’ Information is checked.
+<li>	In ArcMap navigate to File > Export Map</li>
+<li>	Set the output format to PDF; switch to the ‘Advanced tab’ and make sure that the following options are selected:</li>
+<li>	Export PDF layers and Feature Attributes</li>
+<li>	‘Export Map Geo-reference’ Information is checked.</li>
 
 Export your map to PDF and open it in your default PDF reader (often Adobe Reader).
-•	In Adobe Reader navigate to Edit > Analysis Tools and enable one of the following tools:
-o	The Geospatial Location tool will be displaying the coordinates as Latitudes and Longitudes as you move the cursor in the data frame
-
+<li>	In Adobe Reader navigate to Edit > Analysis Tools and enable one of the following tools:</li>
+<dd>o	The Geospatial Location tool will be displaying the coordinates as Latitudes and Longitudes as you move the cursor in the data frame</dd>
+</ul>
 
 The Object Data Tool will show you the GIS attributes that have been embedded in the PDF document. Just double-click on the feature of interest and the attributes will show in the window on the left.
 

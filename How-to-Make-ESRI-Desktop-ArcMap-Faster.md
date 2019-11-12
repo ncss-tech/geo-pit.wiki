@@ -121,123 +121,125 @@ In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 mil-secs, so 
 <b>Perform a spatial Index on all Feature Layers </b>
 Right click on the feature layer then the “Add” button, and “Create” a new spatial index. This will noticeable speed up querying and rendering of the geodatabase. Delete all unneeded spatial indexes.
 
-Clear out the geoprocessing history by going to Arc Catalog>Geoprocessing > Geoprocessing Options and under ‘Results Management’, change the setting to 'Keep results younger than 1 Day' or never at the bottom of the screen.
+<b>Clear out the geoprocessing history </b> by going to Arc Catalog>Geoprocessing > Geoprocessing Options and under ‘Results Management’, change the setting to 'Keep results younger than 1 Day' or never at the bottom of the screen.
 
-•	If many geoprocessing operations are run from ArcMap, validating the history of these operations for a period of two weeks has a serious impact on the performance.
+<li>	If many geoprocessing operations are run from ArcMap, validating the history of these operations for a period of two weeks has a serious impact on the performance. </li>
 
-•	The geoprocessing history is useful if the same processes are executed often but having saved history from many geoprocessing operations can negatively impact performance in Arc Catalog and ArcMap. The geoprocessing history should be reviewed, and processes that will not be repeated should be Removed.
-Turn off build pyramids in raster storage if using a big model with intermediate raster products.
-•	This will make the model process faster by reducing steps to calculate.
-•	You will need to build a pyramid in Arc Catalog later for faster drawing.
+<li>	The geoprocessing history is useful if the same processes are executed often but having saved history from many geoprocessing operations can negatively impact performance in Arc Catalog and ArcMap. The geoprocessing history should be reviewed, and processes that will not be repeated should be Removed.
+<b>Turn off build pyramids </b> in raster storage if using a big model with intermediate raster products. </li>
+<li>	This will make the model process faster by reducing steps to calculate. </li>
+<li>	You will need to build a pyramid in Arc Catalog later for faster drawing. </li>
 
-More Geoprocessing Option
+<b>More Geoprocessing Option </b>
 
-Enable “Background Processing” on this same geoprocessing Options screen. Check mark box "Enable"
+<b>Enable “Background Processing”</b> on this same geoprocessing Options screen. Check mark box "Enable"
 
-On the raster tab click on “File formats”
+<b>On the raster tab click on “File formats” </b>
 Check the “Search only files that match…” radio button
 Then uncheck all raster formats that you do not use.
 This will improve loading time because it is not searching for every kind of file. If you do not know which files you use, you can at leaset delete the ones that you know you do not use.
 
-Data frame properties settings
+<b>Data frame properties settings </b>
 Setting the auto cache will speed up vector data editing in a map scale extent.
-•	Right click on editor frame and click on Data frame Properties.
-•	Check mark Automatically build cache and set minimum. Set editing extent to 5000, Example shown below.
+<li>	Right click on editor frame and click on Data frame Properties. </li>
+<li>	Check mark Automatically build cache and set minimum. Set editing extent to 5000, Example shown below. </li>
 
  
 <h3 id="C3"><div align="center"><b>General Use Tips</b></div> </h3>
 
-Close all extra applications in task manager: it will free up RAM.
+<b>Close all extra applications in task manager: </b> it will free up RAM.
 
 
-Remove all icon from the desktop.  These take up memory and increase startup time.  Move them to another location.  If you really need a quick file then move the file and create a shortcut to the file and put the short cut on the desktop, it takes a lot less memory.  Use the auto sort to arrange the icons.  Sorted icons takes up less memory then scattered icons.
+<b>Remove all icon from the desktop. </b> These take up memory and increase startup time.  Move them to another location.  If you really need a quick file then move the file and create a shortcut to the file and put the short cut on the desktop, it takes a lot less memory.  Use the auto sort to arrange the icons.  Sorted icons takes up less memory then scattered icons.
 
-Redirect the TEMP and TMP variable to C:\Temp for your account.
+<b>Redirect the TEMP and TMP variable </b> to C:\Temp for your account.
 In settings>accounts search for environment and click on Edit environment variables for your account. 
 Right screen shot show the changes.
 
-Make sure external drives are connected to the USB3 port or the thunderbolt port. 
-•	Store data layers on theses drive for faster access. 
+<b>Make sure external drives are connected to the USB3 port or the thunderbolt port. </b>
+<li>	Store data layers on theses drive for faster access. </li>
 
-Use Insomnia on large projects so the computer does not fall asleep.
-•	Click Start
-•	Type insomnia in the search window.
-•	Start program as seen to the right.
-•	Do not minimize the window, it must be open to work.
+<b>Use Insomnia </b> on large projects so the computer does not fall asleep.
+<li>	Click Start </li>
+<li>	Type insomnia in the search window.</li>
+<li>	Start program as seen to the right.</li>
+<li>	Do not minimize the window, it must be open to work.</li>
 
-Put all data on a local drive with the fewest folders and files.
-•	ArcMap is programmed to check the validity of all folder connections in the paths in the specific connection.
+<b>Put all data on a local drive with the fewest folders and files. </b>
+<li>	ArcMap is programmed to check the validity of all folder connections in the paths in the specific connection. </li>
 
-Convert shapefiles to file-based geodatabase - they will render faster.
+<b>Convert shapefiles to file-based geodatabase </b> - they will render faster.
 
-Try to keep all projections for each layer the same - on the fly - projections take time.
-•	Whenever possible, set the projection of the ArcMap data frame to the coordinate system of the largest raster data in the map.
-•	When raster imagery is being projected on the fly, it contributes to slower performance. Vector data projects on the fly much more quickly than raster data.
+<b>Try to keep all projections for each layer the same </b> - on the fly - projections take time.
+<li>	Whenever possible, set the projection of the ArcMap data frame to the coordinate system of the largest raster data in the map. </li>
+<li>	When raster imagery is being projected on the fly, it contributes to slower performance. Vector data projects on the fly much more quickly than raster data. </li>
 
-Run large process in catalog or at least with the display turned off.
+<b>Run large process in catalog or at least with the display turned off. </b>
 
-Make joined field permanent and remove the join, joined fields slows down performance. 
+<b>Make joined field permanent and remove the join</b>, joined fields slows down performance. 
 
-•	Create a new field and use the calculator to move the data from the joined field to the permanent field.  Then remove the join.
-•	use the geoprocessing tool that permanently adds the join field to the target table, so you don’t have to do the extra field create and calculation steps. This works well with feature classes, but the tool can be quite slow with shapefiles.
+<li>	Create a new field and use the calculator to move the data from the joined field to the permanent field.  Then remove the join. </li>
+<li>	use the geoprocessing tool that permanently adds the join field to the target table, so you don’t have to do the extra field create and calculation steps. This works well with feature classes, but the tool can be quite slow with shapefiles. </li>
 
-Close the ArcMap tool box before saving the project.
+<b>Close the ArcMap tool box before saving the project. </b>
 ArcMap will start faster.
 
-Save special tools only to the projects that use them.  
+<b>Save special tools only to the projects that use them.  </b>
 ArcMap is slow to open if you save all the tools to the default settings so that they all load every time.
 
-If ArcMap is taking a long time to load, try renaming the Normal template.
-Rename your Normal templates. The normal template is the template that is automatically loaded from your user profile every time you launch ArcGIS for Desktop. It contains the UI customizations you have made, including toolbars, buttons, window placements, and more. These templates can become corrupt, so by renaming them, you will prompt the software to generate a new, default normal template. Here is how to rename your normal template in version 10: 
-•	Close Arc Catalog and ArcMap.
-•	Navigate to root %userprofile%\AppData*\Roaming\ESRI\Desktop10.5\ArcMap (*if hidden go to the Tools folder options view).
-•	Open the Templates folder.
-•	There will be a ‘Normal.mxt’ file. Right-click on that file and rename it to something besides Normal. Then re-start ArcMap.
-•	Arc Catalog and Arc Toolbox also have normal templates. If need be, navigate to their respective folders and rename their normal templates as well.
-•	If this does not help startup then you can restore the old ‘Normal.mxt’.
-•	You can also make a default backup, so you can always save most of your settings.
-•	Limit custom toolboxes to be associated with specific MXDs that need them if/when you can. 
-Minimize the number of network connections to the server that are saved in an ArcMap document. A huge performance hit occurs if an MXD contains many network connections.  Also reduce the number of folders that have to be opened on your computer in catalog.
+<b>If ArcMap is taking a long time to load, try renaming the Normal template.</b>
+<b>Rename your Normal templates.</b> The normal template is the template that is automatically loaded from your user profile every time you launch ArcGIS for Desktop. It contains the UI customizations you have made, including toolbars, buttons, window placements, and more. These templates can become corrupt, so by renaming them, you will prompt the software to generate a new, default normal template. Here is how to rename your normal template in version 10: 
+<li>	Close Arc Catalog and ArcMap.</li>
+<li>	Navigate to root %userprofile%\AppData*\Roaming\ESRI\Desktop10.5\ArcMap (*if hidden go to the Tools folder options view).</li>
+<li>	Open the Templates folder.</li>
+<li>	There will be a ‘Normal.mxt’ file. Right-click on that file and rename it to something besides Normal. Then re-start ArcMap.</li>
+<li>	Arc Catalog and Arc Toolbox also have normal templates. If need be, navigate to their respective folders and rename their normal templates as well.</li>
+<li>	If this does not help startup then you can restore the old ‘Normal.mxt’.</li>
+<li>	You can also make a default backup, so you can always save most of your settings.</li>
+<li>	Limit custom toolboxes to be associated with specific MXDs that need them if/when you can. </li>
+<b>Minimize the number of network connections </b> to the server that are saved in an ArcMap document. A huge performance hit occurs if an MXD contains many network connections.  Also reduce the number of folders that have to be opened on your computer in catalog.
 
-Navigate to ArcMap > Windows > Image Analysis Window right-click on the raster and choose “Accelerate”. Give ArcMap a few moments to pre-cache the raster and enjoy the smooth and seamless navigation (hold the “Q” button on the keyboard to pan around the dataset continuously).
-•	This does not work well with a networked raster.
-•	This process uses the graphics card for rendering instead of RAM.
-•	This may not help with compacted imagery like Mr. Sid.
+<b>Navigate to ArcMap > Windows > Image Analysis Window right-click on the raster and choose “Accelerate”. </b> Give ArcMap a few moments to pre-cache the raster and enjoy the smooth and seamless navigation (hold the “Q” button on the keyboard to pan around the dataset continuously).
+<li>	This does not work well with a networked raster. </li>
+<li>	This process uses the graphics card for rendering instead of RAM.</li>
+<li>	This may not help with compacted imagery like Mr. Sid.</li>
 
 
-Enable Feature Cache from the Table of Contents > Properties.
+<b>Enable Feature Cache </b> from the Table of Contents > Properties.
 
-Set a scale range for large vector layers. Large vector layers are notorious for slow rendering and appear to ‘crawl’ across the screen as they are drawn. This setting can be accessed within the layer properties (see at right). An ‘Out beyond’ setting of greater than 1:250,000 is not recommended. For displaying soil data at scales beyond 1:250,000, the gSSURGO is recommended instead.
+<b>Set a scale range for large vector layers. </b> Large vector layers are notorious for slow rendering and appear to ‘crawl’ across the screen as they are drawn. This setting can be accessed within the layer properties (see at right). An ‘Out beyond’ setting of greater than 1:250,000 is not recommended. For displaying soil data at scales beyond 1:250,000, the gSSURGO is recommended instead.
 
-Set scales for labels and annotation to speed up drawing.
+<b>Set scales for labels and annotation to speed up drawing. </b>
 
-Analyze your map
+<b>Analyze your map </b>
 Analyzing your map helps you to improve the drawing performance of your ArcMap documents by generating a list of potential display performance issues—much like a spell checker in a word processing program. Each problem description guides you to suggested updates that you can make to your map layer to address the issue and improve map drawing performance.
-
-•	Click on File >> Analyze Map (screen shot to the right).
-•	An inset window will open at the bottom of your screen.
-•	Errors and warnings give reasons why the map is having poor performance (Example below).
-
-There are three types of messages in the Prepare window:
-Error  
-Warning  
-Message  
+<ul>
+<li>	Click on File >> Analyze Map (screen shot to the right).</li>
+<li>	An inset window will open at the bottom of your screen.</li>
+<li>	Errors and warnings give reasons why the map is having poor performance (Example below).</li>
+</ul>
+There are three types of messages in the <b>Prepare </b>window:
+<b><li>Error   </li></b>
+<b><li>Warning  </li></b>
+<b><li>Message  </li></b>
 You can right-click each message to get a quick suggestion on how you can address that specific issue. This will also give you access to a help topic with more information, such as additional repair options. The item in bold in each list will provide the default approach for addressing each issue.
+<ul>
+<li>	As you evaluate the results in the <b>Prepare </b> window you have the option to address or ignore messages and warnings. If you choose to ignore, you can mark as an exception by right-clicking the message or warning and choosing <b>Mark As Exception</b>. </li>
+<li>	Click File > Analyze Map on the main menu. </li>
+<li>	The Prepare window with its list of Errors, Warnings, and Messages will be displayed. </li>
+</ul>
+<b>Convert floating point to integer in raster maps for faster processing.</b>
+<ul>
+General rules:
+<li>	Integer sums and products take the same time, divisions and modulo are three times slower. </li>
+<li>	Floating-point products are twice slower than sums, and divisions even slower. </li>
+<li>	Smaller is faster </li>
+<li>	64 bits integer precision is slow. </li>
+<li>	Float 32 bits is faster than 64 bits on sums, but not different on products and divisions. </li>
+<li>	80- and 128-bits precisions should only be used when absolutely necessary, they are very slow. </li>
+</ul>
 
-•	As you evaluate the results in the Prepare window you have the option to address or ignore messages and warnings. If you choose to ignore, you can mark as an exception by right-clicking the message or warning and choosing Mark As Exception.
-•	Click File > Analyze Map on the main menu.
-•	The Prepare window with its list of Errors, Warnings, and Messages will be displayed.
-
-Convert floating point to integer in raster maps for faster processing.
-General rules
-•	Integer sums and products take the same time, divisions and modulo are three times slower.
-•	Floating-point products are twice slower than sums, and divisions even slower.
-•	Smaller is faster
-•	64 bits integer precision is slow.
-•	Float 32 bits is faster than 64 bits on sums, but not different on products and divisions.
-•	80- and 128-bits precisions should only be used when absolutely necessary, they are very slow.
-
-Do not use Personal Geodatabases (PGDB) (.mdb) format, use file geodatabase (GDB).
+<b>Do not use Personal Geodatabases (PGDB) (.mdb) format, use file geodatabase (GDB). </b>
 Display, selection, and geoprocessing issues exist when using .mdb files These issues seem to be related to performance (e.g., on machines with both spinning disks and SSDs: about 60 seconds to open a 100 record, 500kb shapefile, another 60 seconds to export (locally)) which then may or may not contribute to the overall flaky behavior that we get in the desktop (i.e., random features just not appearing in the map).
 Figure to the right show time to display different file types; shape files are the slowest and file geodatabases is the quickest.
  

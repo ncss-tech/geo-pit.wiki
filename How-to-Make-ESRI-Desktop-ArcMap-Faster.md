@@ -9,17 +9,22 @@ Compiled by Kevin Godsey
 <div align="left"><a href="#C5">5.	Other New Functions</a></div>
 
 <div align="center"><h3 id="C1">Major Changes </h3></div>
+<p>
+<b>Adjustments to ArcCatalog Settings </b>
+</p>
 <b>Change your home folder in ArcMap/Catalog view. </b>(Not Arc Catalog).
-Redirect your home folder through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. Set the location for your Home Folder by typing C:\workspace.  If the folder does not exist ArcMap will ask if you want to create it, click Yes.
+<p>
+Redirect your home folder through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. Set the location for your Home Folder by typing C:\workspace.  If the folder does not exist ArcMap will ask if you want to create it, click Yes. </p>
+<p>
+<b>Copy the Default.gdb </b> to the C:\workspace folder in file explorer.  </b>
+<li> Copy the default database in your documents folder and paste it twice into the C:\workspace and rename the two databases as ‘Default’ and ‘scratch’.</li>
+<li> Redirect the workspace in Geoprocessing >> Environments (see below).</li>
+</p>
 
-<b>Copy the Default.gdb </b> to the C:\workspace folder in file explorer. 
-•	Copy the default database in your documents folder and paste it twice into the C:\workspace and rename the two databases as ‘Default’ and ‘scratch’.
-•	Redirect the workspace in Geoprocessing >> Environments (see below).
-
-
+<p>
 <b>Local Cache</b>: Also move the Local Caches folder to the C:\workspace folder.
-•	Redirect the cache path to that folder in the ArcMap options (see below).
-
+<li> Redirect the cache path to that folder in the ArcMap options (see below).</li>
+</p>
 Like the Home Folder path –
 If you have MXDs from before updating the Catalog Home Folder Path Setting, you may need to double-check the Map Document Properties of your MXD to make sure their Default database is pointed at the new Default you have configured. Otherwise, the MXD will keep going out to the network for some (many/all) things.
 
@@ -31,7 +36,7 @@ After changing it, you need to save/close/re-open the MXD for it to actually tak
 <b>Changes to Window</b>
 
 <b>Remove all extraneous programs from the main menu screen. </b>
-All the large boxes on the right hand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the taskbar at the bottom of the screen.
+All the large boxes on the right hand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the task bar at the bottom of the screen.
 Another place you can remove programs from startup is in the task manager window on the Startup tab. Right click on the program and click disable; again, this only disables the program from starting at start up. 
 
 <b>Reboot your machine. </b>
@@ -68,33 +73,34 @@ Move all unneeded files from the C: drive to an external drive.  Also use disk c
 <b>Do not check for GIS connection on your task bar: </b>
 If you do not use services and your internet is slow, you can right click on the globe icon in the task window and check mark the never check ARCGIS on line. This may not make a significant difference on faster machines and fast internet connections.
 <b>Use internal extradrive or flash drive in USB3 port for ReadyBoost.</b>
-•	It may not help with new machines with lots of RAM.
-•	If you have a SSD card it may not be an option.
+<li>	It may not help with new machines with lots of RAM. </li>
+<li>	If you have a SSD card it may not be an option. </li>
 Right click on external drive in file explorer and open properties box.  If it can use readyboost the option will be in the window. Screen shot on left shows usable drive and screen shot on the right shows where a drive can not be used.
 ReadyBoost allows the system to make use of one of these speedy storage devices as a cache, improving overall performance of the system.  The flash storage device that you choose to use for ReadyBoost should meet the following specifications set by Microsoft:
-•	Capacity of at least 256 MB, with at least 64 kilobytes (KB) of free space
-•	At least a 2.5 MB/sec throughput for 4-KB random reads
-•	At least a 1.75 MB/sec throughput for 1MB random writes
+<li>	Capacity of at least 256 MB, with at least 64 kilobytes (KB) of free space </li>
+<li>	At least a 2.5 MB/sec throughput for 4-KB random reads </li>
+<li>	At least a 1.75 MB/sec throughput for 1MB random writes </li>
 Here's another nice feature: If Windows doesn't think ReadyBoost will provide a performance gain, it will tell you and won't let you enable it. (Right screen shot below). Additional information available in the Appendix.
 
 <b>Adjustments to ArcMap Options</b>
 Click Customize > ArcMap Options.
 <b>In the ‘General’ tab </b>
 <b>Remove check mark </b> for “Make newly added layers visible by default”
-•	This will load faster because it is not trying to draw the maps.
+<li>	This will load faster because it is not trying to draw the maps. </li>
 
 <b>Uncheck go to last location when Add Data dialog first used. </b>
-•	This increases the open data window because it is not trying to find some place specific, especially if the last place was on a map service.
+<li>	This increases the open data window because it is not trying to find some place specific, especially if the last place was on a map service.</li>
 
 <b>In the ‘Data View’ tab </b>
 Check mark “Enable hardware acceleration for supported layers on the DataView tab.
 
 <b>In the ‘Display Cache’ tab 
 Clear the Display Cache. </b>
-•	The display cache facilitates panning and zooming in the existing map but if the cache is retained instead of being cleared from one map to the next there is a big performance hit.
+<li>	The display cache facilitates panning and zooming in the existing map but if the cache is retained instead of being cleared from one map to the next there is a big performance hit.</li>
+
 <b>Use parallel process function</b> in geoprocessing environments for geoprocessing tasks.
 
-•	You can set the processing by number of cores 1-4 or percentages. 50 percent will pass the process over half the cores while 100 percent will pass the process across all cores in your machine. A computer with Intel CORE i7 has four cores. This may not work for all process, but I have seen an increase for many tools.
+<li>	You can set the processing by number of cores 1-4 or percentages. 50 percent will pass the process over half the cores while 100 percent will pass the process across all cores in your machine. A computer with Intel CORE i7 has four cores. This may not work for all process, but I have seen an increase for many tools. </li>
 
 
 <b>Adjustments in Advanced ArcMap Settings</b>: These need to be changed by your administrator.
@@ -114,12 +120,14 @@ In the ‘Data Frame’ tab set ‘Data Frame Refresh Rate’ to 1 mil-secs, so 
 <b>More ArcMap Catalog settings</b>
 
 <b>Build Pyramids for grids when working with raster maps.</b>
-•	Right click on grid in Catalog
-•	Click on Build Pyramids
-•	Unless you know better use default settings.
+<li>	Right click on grid in Catalog</li>
+<li>	Click on Build Pyramids</li>
+<li>	Unless you know better use default settings.</li>
 
 <b>Perform a spatial Index on all Feature Layers </b>
 Right click on the feature layer then the “Add” button, and “Create” a new spatial index. This will noticeable speed up querying and rendering of the geodatabase. Delete all unneeded spatial indexes.
+
+<b>More adjustments to the Geoprocessing Environments Settings</b>
 
 <b>Clear out the geoprocessing history </b> by going to Arc Catalog>Geoprocessing > Geoprocessing Options and under ‘Results Management’, change the setting to 'Keep results younger than 1 Day' or never at the bottom of the screen.
 

@@ -205,6 +205,9 @@ ArcMap is slow to open if you save all the tools to the default settings so that
 <li>	If this does not help startup then you can restore the old ‘Normal.mxt’.</li>
 <li>	You can also make a default backup, so you can always save most of your settings.</li>
 <li>	Limit custom toolboxes to be associated with specific MXDs that need them if/when you can. </li>
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_templates.jpg)
+
 <b>Minimize the number of network connections </b> to the server that are saved in an ArcMap document. A huge performance hit occurs if an MXD contains many network connections.  Also reduce the number of folders that have to be opened on your computer in catalog.
 
 <b>Navigate to ArcMap > Windows > Image Analysis Window right-click on the raster and choose “Accelerate”. </b> Give ArcMap a few moments to pre-cache the raster and enjoy the smooth and seamless navigation (hold the “Q” button on the keyboard to pan around the dataset continuously).
@@ -212,12 +215,17 @@ ArcMap is slow to open if you save all the tools to the default settings so that
 <li>	This process uses the graphics card for rendering instead of RAM.</li>
 <li>	This may not help with compacted imagery like Mr. Sid.</li>
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/image_analysis.jpg)
 
 <b>Enable Feature Cache </b> from the Table of Contents > Properties.
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/feature_cache.jpg)
 
 <b>Set a scale range for large vector layers. </b> Large vector layers are notorious for slow rendering and appear to ‘crawl’ across the screen as they are drawn. This setting can be accessed within the layer properties (see at right). An ‘Out beyond’ setting of greater than 1:250,000 is not recommended. For displaying soil data at scales beyond 1:250,000, the gSSURGO is recommended instead.
 
 <b>Set scales for labels and annotation to speed up drawing. </b>
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/set_scale_range.jpg)
 
 <b>Analyze your map </b>
 Analyzing your map helps you to improve the drawing performance of your ArcMap documents by generating a list of potential display performance issues—much like a spell checker in a word processing program. Each problem description guides you to suggested updates that you can make to your map layer to address the issue and improve map drawing performance.
@@ -226,16 +234,25 @@ Analyzing your map helps you to improve the drawing performance of your ArcMap d
 <li>	An inset window will open at the bottom of your screen.</li>
 <li>	Errors and warnings give reasons why the map is having poor performance (Example below).</li>
 </ul>
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/analyze_map.jpg)
+
 There are three types of messages in the <b>Prepare </b>window:
 <b><li>Error   </li></b>
 <b><li>Warning  </li></b>
 <b><li>Message  </li></b>
 You can right-click each message to get a quick suggestion on how you can address that specific issue. This will also give you access to a help topic with more information, such as additional repair options. The item in bold in each list will provide the default approach for addressing each issue.
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/analyze_map_issue.jpg)
+
 <ul>
 <li>	As you evaluate the results in the <b>Prepare </b> window you have the option to address or ignore messages and warnings. If you choose to ignore, you can mark as an exception by right-clicking the message or warning and choosing <b>Mark As Exception</b>. </li>
 <li>	Click File > Analyze Map on the main menu. </li>
 <li>	The Prepare window with its list of Errors, Warnings, and Messages will be displayed. </li>
 </ul>
+
+![]( https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/help.jpg)
+
 <b>Convert floating point to integer in raster maps for faster processing.</b>
 <ul>
 General rules:
@@ -250,6 +267,8 @@ General rules:
 <b>Do not use Personal Geodatabases (PGDB) (.mdb) format, use file geodatabase (GDB). </b>
 Display, selection, and geoprocessing issues exist when using .mdb files These issues seem to be related to performance (e.g., on machines with both spinning disks and SSDs: about 60 seconds to open a 100 record, 500kb shapefile, another 60 seconds to export (locally)) which then may or may not contribute to the overall flaky behavior that we get in the desktop (i.e., random features just not appearing in the map).
 Figure to the right show time to display different file types; shape files are the slowest and file geodatabases is the quickest.
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/data_access.jpg)
  
 <h3 id="C4"><div align="center"><b>Summary list of best practices in ArcMap</b></div></h3>
 Many of these practices can be looked up in ESRI help if you do not know how to do it.  They are listed in order from simple to more complex.  You may never encounter many of these using basic GIS.  Some of them may not significantly help rendering with faster SSD cards and larger RAM sized computers.
@@ -298,10 +317,14 @@ Many of these practices can be looked up in ESRI help if you do not know how to 
 <ul>
 1.	You can now rename and change the field’s types in the file geodatabase after the field has been created.
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/feature_class_prop.jpg)
+
 <li>	Open the feature class properties in a file geodatabase, navigate to fields and you’ll find out that you can now rename them or select a different data type.  Warning you can lose some data when changing data types. </li>
 
 <b>2.	Export data table to Excel </b>
 You no longer must export the tabular data to dBase tables in ArcMap and then open them in EXCEL to save as CSV or XLS documents. Use the tool to convert the data straight to XLS! 
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/table_excel.jpg)
 
 <b>3.	Creating PDF with location data embedded. </b>
 </ul>
@@ -317,8 +340,11 @@ Export your map to PDF and open it in your default PDF reader (often Adobe Reade
 <dd>o	The Geospatial Location tool will be displaying the coordinates as Latitudes and Longitudes as you move the cursor in the data frame</dd>
 </ul>
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/analysis.jpg)
+
 The Object Data Tool will show you the GIS attributes that have been embedded in the PDF document. Just double-click on the feature of interest and the attributes will show in the window on the left.
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/object_data_tool.jpg)
 
 Additional Resources:
 [ArcMap Tips and Tricks: The 7 Golden Rules](http://gisgeography.com/arcmap-tips-and-tricks-golden-rules/)

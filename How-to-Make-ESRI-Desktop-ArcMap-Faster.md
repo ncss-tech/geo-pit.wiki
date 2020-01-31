@@ -145,13 +145,15 @@ Right click on the feature layer then the “Add” button, and “Create” a n
 <b>On the raster tab click on “File formats” </b>
 Check the “Search only files that match…” radio button
 Then uncheck all raster formats that you do not use.
-This will improve loading time because it is not searching for every kind of file. If you do not know which files you use, you can at leaset delete the ones that you know you do not use.
+This will improve loading time because it is not searching for every kind of file. If you do not know which files you use, you can at least delete the ones that you know you do not use.
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting_raster.jpg)
 
 <b>Data frame properties settings </b>
 Setting the auto cache will speed up vector data editing in a map scale extent.
 <li>	Right click on editor frame and click on Data frame Properties. </li>
 <li>	Check mark Automatically build cache and set minimum. Set editing extent to 5000, Example shown below. </li>
-
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting_data_frame.jpg)
  
 <h3 id="C3"><div align="center"><b>General Use Tips</b></div> </h3>
 
@@ -164,14 +166,22 @@ Setting the auto cache will speed up vector data editing in a map scale extent.
 In settings>accounts search for environment and click on Edit environment variables for your account. 
 Right screen shot show the changes.
 
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/settings_temp.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/environment_variable.jpg)
+
+
 <b>Make sure external drives are connected to the USB3 port or the thunderbolt port. </b>
 <li>	Store data layers on theses drive for faster access. </li>
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/usb3.jpg)
 
 <b>Use Insomnia </b> on large projects so the computer does not fall asleep.
 <li>	Click Start </li>
 <li>	Type insomnia in the search window.</li>
 <li>	Start program as seen to the right.</li>
 <li>	Do not minimize the window, it must be open to work.</li>
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Insomnia2.jpg)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Insomnia.jpg)
 
 <b>Put all data on a local drive with the fewest folders and files. </b>
 <li>	ArcMap is programmed to check the validity of all folder connections in the paths in the specific connection. </li>

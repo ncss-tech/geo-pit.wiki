@@ -16,6 +16,7 @@ Compiled by Kevin Godsey
 <p>
 Redirect your home folder through the Catalog Window Options in ArcMap. Click the button on the top right corner of the Catalog Window and then click the ‘Home Folder’ tab. Set the location for your Home Folder by typing C:\workspace.  If the folder does not exist ArcMap will ask if you want to create it, click Yes. </p>
 <p>
+
 <b>Copy the Default.gdb </b> to the C:\workspace folder in file explorer.  </b>
 <li> Copy the default database in your documents folder and paste it twice into the C:\workspace and rename the two databases as ‘Default’ and ‘scratch’.</li>
 <li> Redirect the workspace in Geoprocessing >> Environments (see below).</li>
@@ -24,7 +25,12 @@ Redirect your home folder through the Catalog Window Options in ArcMap. Click th
 <p>
 <b>Local Cache</b>: Also move the Local Caches folder to the C:\workspace folder.
 <li> Redirect the cache path to that folder in the ArcMap options (see below).</li>
+
+ ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/environement_setting_workspace.jpg)
 </p>
+
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcmap_catalog_options.jpg)
+
 Like the Home Folder path –
 If you have MXDs from before updating the Catalog Home Folder Path Setting, you may need to double-check the Map Document Properties of your MXD to make sure their Default database is pointed at the new Default you have configured. Otherwise, the MXD will keep going out to the network for some (many/all) things.
 

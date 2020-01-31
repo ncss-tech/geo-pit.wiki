@@ -44,7 +44,7 @@ After changing it, you need to save/close/re-open the MXD for it to actually tak
 <b>Remove all extraneous programs from the main menu screen. </b>
 All the large boxes on the right hand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the task bar at the bottom of the screen.
 Another place you can remove programs from startup is in the task manager window on the Startup tab. Right click on the program and click disable; again, this only disables the program from starting at start up. 
-![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Window2.JPG)
+![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Window.JPG)
 
 <p>
 <b>Reboot your machine. </b>

@@ -45,6 +45,8 @@ After changing it, you need to save/close/re-open the MXD for it to actually tak
 All the large boxes on the right hand side should be removed. Right click and select unpin from start. Repeat until all the boxes are removed.  These programs take up memory and increase start up time.  This will not delete the program and they will still be available in the menu on the left.  If you want quick access, then put a short cut icon on the task bar at the bottom of the screen.
 Another place you can remove programs from startup is in the task manager window on the Startup tab. Right click on the program and click disable; again, this only disables the program from starting at start up. 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/Window.JPG)
+
+<p>
 <b>Reboot your machine. </b>
 Not restarting each day can cause applications and processes to pile up in the Task Manager and, because of this, you can expect slow performance. It is best to start with a clean slate and reboot the machine.
 If you are in ArcMap <b>all day long </b> it is best to restart the computer at lunch to clean out the memory.
@@ -54,6 +56,7 @@ Restart your computer at the start of each day for peak performance; restarting 
 Restarting closes all the software running on your PC—not only the programs you see running on the task bar, but also dozens of services that might have been started by various programs and never stopped. Restarting can fix mysterious performance problems when the exact cause is hard to pinpoint.
 
 If you keep so many programs, e mail messages, and websites open that you think restarting is a hassle, that's probably a sign you should restart your PC. The more things you have open and the longer you keep them running, the greater the chances your PC will bog down and eventually run low on memory.
+</p>
 
 <h3 id="C2"><div align="center"><b>Changes Based on Use</b></div> </h3>
 
@@ -88,6 +91,7 @@ Move all unneeded files from the C: drive to an external drive.  Also use disk c
 <b>Do not check for GIS connection on your task bar: </b>
 If you do not use services and your internet is slow, you can right click on the globe icon in the task window and check mark the never check ARCGIS on line. This may not make a significant difference on faster machines and fast internet connections.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/arcgis_connection_properties.jpg)
+<p>
 <b>Use internal extradrive or flash drive in USB3 port for ReadyBoost.</b>
 <li>	It may not help with new machines with lots of RAM. </li>
 <li>	If you have a SSD card it may not be an option. </li>
@@ -97,11 +101,12 @@ ReadyBoost allows the system to make use of one of these speedy storage devices 
 <li>	At least a 2.5 MB/sec throughput for 4-KB random reads </li>
 <li>	At least a 1.75 MB/sec throughput for 1MB random writes </li>
 Here's another nice feature: If Windows doesn't think ReadyBoost will provide a performance gain, it will tell you and won't let you enable it. (Right screen shot below). Additional information available in the Appendix.
-
+</p>
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/disk_clean.jpg)
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/disk_clean2.jpg)
 
 
+<p>
 <b>Adjustments to ArcMap Options</b>
 Click Customize > ArcMap Options.
 <b>In the ‘General’ tab </b>
@@ -113,7 +118,7 @@ Click Customize > ArcMap Options.
 
 <b>In the ‘Data View’ tab </b>
 Check mark “Enable hardware acceleration for supported layers on the DataView tab.
-
+</p>
 <b>In the ‘Display Cache’ tab 
 Clear the Display Cache. </b>
 <li>	The display cache facilitates panning and zooming in the existing map but if the cache is retained instead of being cleared from one map to the next there is a big performance hit.</li>
@@ -128,11 +133,12 @@ Clear the Display Cache. </b>
 
 <b>Start ‘AdvancedArcMapSettings.exe’</b> in the Utilities folder of Desktop10.X as indicated below.  
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting.jpg)
+<p>
 <b>Raster settings </b>
 Do not change if you have limited RAM memory.
 If you use large raster set this may help.  If not it can overwelm you RAM and slow the system down.  In the ‘Raster’ tab, set the ‘maximum number of attribute table entries’ to 100,000,000. (Note: Administrator must do the following changes).  This only helps if you have enough RAM to handle the large data files. 
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting_raster.jpg)
-
+</p>
 <b>JET engine settings</b>
 In the ‘Editor’ tab set the ‘JET engine max # of records to calculate’ to 9,000,000.
 ![](https://github.com/ncss-tech/geo-pit/blob/master/wiki_pictures/make_arcmap_faster_win10/advanced_arcmap_setting_editor.jpg)
